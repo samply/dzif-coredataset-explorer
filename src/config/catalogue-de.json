@@ -1,0 +1,2787 @@
+[
+  {
+    "key": "study",
+    "name": "Studie",
+    "fieldType": "group",
+    "childCategories": [
+      {
+        "key": "AFFILIATION_TTU_TI",
+        "name": "Affiliation TTU/TI",
+        "fieldType": "single-select",
+        "type": "EQUALS",
+        "criteria": [
+          {
+            "key": "TI-ACADEMY",
+            "name": "TI DZIF Academy"
+          },
+          {
+            "key": "TI-API",
+            "name": "TI Afrikanische Partner Institutionen"
+          },
+          {
+            "key": "TI-BB",
+            "name": "TI Biobanking"
+          },
+          {
+            "key": "TI-BP",
+            "name": "TI Bioinformatics Platform"
+          },
+          {
+            "key": "TI-BBD",
+            "name": "TI Bioressourcen, Biodaten und digitale Gesundheit"
+          },
+          {
+            "key": "TI-CTU",
+            "name": "TI Clinical Trial Unit"
+          },
+          {
+            "key": "TI-EPI",
+            "name": "TI Epidemiology"
+          },
+          {
+            "key": "TI-NA",
+            "name": "TI Novel Antivirals"
+          },
+          {
+            "key": "TI-PDU",
+            "name": "TI Produktentwicklung"
+          },
+          {
+            "key": "TI-PR",
+            "name": "TI Pathogen Repository"
+          },
+          {
+            "key": "TTU-CAIMI",
+            "name": "TTU Ambulant erworbene Infektionen an mukosalen Grenzflächen"
+          },
+          {
+            "key": "TTU-EI",
+            "name": "TTU Neu auftretende Infektionskrankheiten"
+          },
+          {
+            "key": "TTU-GII",
+            "name": "TTU Gastrointestinal Infections"
+          },
+          {
+            "key": "TTU-HAI",
+            "name": "TTU Gesundheitssystem-assoziierte Infektionen"
+          },
+          {
+            "key": "TTU-HA",
+            "name": "TTU HAARBI"
+          },
+          {
+            "key": "TTU-HEPATITIS",
+            "name": "TTU Hepatitis"
+          },
+          {
+            "key": "TTU-HIV",
+            "name": "TTU HIV"
+          },
+          {
+            "key": "TTU-IICH",
+            "name": "TTU Infektionen im Immungeschwächten Wirt"
+          },
+          {
+            "key": "TTU-MALARIA-NTD",
+            "name": "TTU Malaria und vernachlässigte Tropenkrankheiten"
+          },
+          {
+            "key": "TTU-NAB",
+            "name": "TTU Neue Antibiotika"
+          },
+          {
+            "key": "TTU-TB",
+            "name": "TTU Tuberkulose"
+          },
+          {
+            "key": "OTHER",
+            "name": "Andere TTU/TI"
+          }
+        ]
+      },
+      {
+        "key": "AFFILATION_STUDY",
+        "name": "Affiliation Studie/Kohorte",
+        "fieldType": "single-select",
+        "type": "EQUALS",
+        "criteria": [
+          {
+            "key": "TX",
+            "name": "Transplantations-Kohorte"
+          },
+          {
+            "key": "HIV",
+            "name": "HIV-Kohorte"
+          },
+          {
+            "key": "FWS",
+            "name": "Fever Without Source"
+          },
+          {
+            "key": "FWSC",
+            "name": "Fever Without Source - Children"
+          },
+          {
+            "key": "TIARA",
+            "name": "TIARA: MDRO colonization in complex surgical patients"
+          },
+          {
+            "key": "TBC",
+            "name": "Tuberkulose"
+          },
+          {
+            "key": "KS",
+            "name": "Epstein-Barr-Virus"
+          },
+          {
+            "key": "LACHMI",
+            "name": "Controlled Human Malaria Infection"
+          },
+          {
+            "key": "HBV",
+            "name": "Hepatitis-Kohorte"
+          },
+          {
+            "key": "COVT",
+            "name": "COVID Autopsieregister"
+          },
+          {
+            "key": "CRYO",
+            "name": "DZIF Gewebebank"
+          },
+          {
+            "key": "OTHER",
+            "name": "Andere Kohorte/Studie"
+          }
+        ]
+      },
+      {
+        "key": "ORG_UNIT",
+        "name": "Studienstandort",
+        "fieldType": "single-select",
+        "type": "EQUALS",
+        "criteria": [
+          {
+            "key": "AFRP",
+            "name": "African Partner Site"
+          },
+          {
+            "key": "BN",
+            "name": "Bonn"
+          },
+          {
+            "key": "BOR",
+            "name": "Borstel"
+          },
+          {
+            "key": "BS",
+            "name": "Braunschweig"
+          },
+          {
+            "key": "BSDSMZ",
+            "name": "Braunschweig - DSMZ"
+          },
+          {
+            "key": "DUE",
+            "name": "Düsseldorf"
+          },
+          {
+            "key": "GI",
+            "name": "Gießen"
+          },
+          {
+            "key": "H",
+            "name": "Hannover"
+          },
+          {
+            "key": "HD",
+            "name": "Heidelberg"
+          },
+          {
+            "key": "HH",
+            "name": "Hamburg Universität"
+          },
+          {
+            "key": "HHBNI",
+            "name": "Hamburg (BNI)"
+          },
+          {
+            "key": "HHUKE",
+            "name": "Hamburg (UKE)"
+          },
+          {
+            "key": "HL",
+            "name": "Lübeck"
+          },
+          {
+            "key": "K",
+            "name": "Köln"
+          },
+          {
+            "key": "MLMU",
+            "name": "München (LMU)"
+          },
+          {
+            "key": "MR",
+            "name": "Marburg"
+          },
+          {
+            "key": "MTUM",
+            "name": "München (TUM)"
+          },
+          {
+            "key": "RIEMS",
+            "name": "Riems"
+          },
+          {
+            "key": "TUE",
+            "name": "Tübingen"
+          },
+          {
+            "key": "OTHER",
+            "name": "Anderer Standort"
+          }
+        ]
+      },
+      {
+        "key": "CONSENT_GENERAL",
+        "name": "Einwilligungserklärung",
+        "fieldType": "single-select",
+        "type": "EQUALS",
+        "criteria": [
+          {
+            "key": "BIO",
+            "name": "Bioprobenentnahme erlaubt"
+          },
+          {
+            "key": "CC",
+            "name": "Freigabe Kontaktierung Mitbehandler:innen"
+          },
+          {
+            "key": "HI",
+            "name": "Freigabe Krankenkassendaten"
+          },
+          {
+            "key": "RP",
+            "name": "Freigabe Rekontaktierung Patient:in"
+          },
+          {
+            "key": "EU",
+            "name": "Freigabe Weitergabe EU Ausland"
+          },
+          {
+            "key": "NEU",
+            "name": "Freigabe Weitergabe Nicht-EU Ausland"
+          },
+          {
+            "key": "CU",
+            "name": "Freigabe kommerzielle Nutzung"
+          },
+          {
+            "key": "OTHER",
+            "name": "Weitere Freigabe(n)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "person",
+    "name": "Person",
+    "fieldType": "group",
+    "childCategories": [
+      {
+        "key": "Einwilligungserklärung",
+        "name": "Einwilligungserklärung",
+        "fieldType": "group",
+        "childCategories": [
+          {
+            "key": "CONSENT_SIGN",
+            "name": "Einwilligungserklärung",
+            "fieldType": "single-select",
+            "type": "EQUALS",
+            "criteria": [
+              {
+                "key": "Y",
+                "name": "Ja"
+              },
+              {
+                "key": "N",
+                "name": "Nein"
+              },
+              {
+                "key": "P",
+                "name": "Eingeschränkt"
+              }
+            ]
+          },
+          {
+            "key": "CONSENT_RESTRICTION",
+            "name": "Informed consent restriction",
+            "fieldType": "single-select",
+            "type": "EQUALS",
+            "criteria": [
+              {
+                "key": "N",
+                "name": "Nein, es wurden keine Einschränkungen gemacht"
+              },
+              {
+                "key": "BIO",
+                "name": "Bioprobenentnahme Erlaubnis entzogen"
+              },
+              {
+                "key": "CC",
+                "name": "Keine Freigabe Kontaktierung Mitbehandler:innen"
+              },
+              {
+                "key": "HI",
+                "name": "Keine Freigabe Krankenkassendaten"
+              },
+              {
+                "key": "RP",
+                "name": "Keine Freigabe Rekontaktierung Patient:in"
+              },
+              {
+                "key": "OTHER",
+                "name": "Weitere Freigabe(n) entzogen"
+              }
+            ]
+          },
+          {
+            "key": "CONSENT_SIGNDATE",
+            "name": "Date of declaration of consent",
+            "fieldType": "date",
+            "type": "BETWEEN"
+          }
+        ]
+      },
+      {
+        "key": "PARTICIPANT_TYPE",
+        "name": "Art der Teilnahme",
+        "fieldType": "single-select",
+        "type": "EQUALS",
+        "criteria": [
+          {
+            "key": "P",
+            "name": "Patient:in"
+          },
+          {
+            "key": "C",
+            "name": "Kontrolle"
+          }
+        ]
+      },
+      {
+        "key": "STUDY_ENDPOINT",
+        "name": "Studienendpunkt",
+        "fieldType": "single-select",
+        "type": "EQUALS",
+        "criteria": [
+          {
+            "key": "AK",
+            "name": "Patient:in ist noch aktiv in der Studie"
+          },
+          {
+            "key": "AL",
+            "name": "Patient:in hat Studie regulär beendet, lebendig zu Hause"
+          },
+          {
+            "key": "HO",
+            "name": "Patient:in wurde ins Krankenhaus eingewiesen"
+          },
+          {
+            "key": "RE",
+            "name": "Patient:in wurde in Reha entlassen"
+          },
+          {
+            "key": "LTCF",
+            "name": "Patient:in wurde in Langzeitpflegeeinrichtung überwiesen"
+          },
+          {
+            "key": "TR",
+            "name": "Patient:in wurde in eine andere Einrichtung (nicht palliativ) überwiesen"
+          },
+          {
+            "key": "PA",
+            "name": "Patient:in ist palliativ entlassen oder überwiesen worden"
+          },
+          {
+            "key": "DE",
+            "name": "Patient:in ist verstorben"
+          },
+          {
+            "key": "X1",
+            "name": "Loss-to-follow-up: Patient:in hat Studie vorzeitig beendet"
+          },
+          {
+            "key": "X2",
+            "name": "Loss-to-follow-up: Patient:in ist nicht mehr erreichbar/auffindbar"
+          },
+          {
+            "key": "X3",
+            "name": "Loss-to-follow-up o.n.A"
+          }
+        ]
+      },
+      {
+        "key": "DATE_OF_DEATH",
+        "name": "Todeszeitpunkt",
+        "fieldType": "date",
+        "type": "BETWEEN"
+      },
+      {
+        "key": "SEX",
+        "name": "Geschlecht",
+        "fieldType": "group",
+        "childCategories": [
+          {
+            "key": "gender",
+            "name": "Geschlecht",
+            "fieldType": "single-select",
+            "type": "EQUALS",
+            "criteria": [
+              {
+                "key": "M",
+                "name": "Männlich"
+              },
+              {
+                "key": "F",
+                "name": "Weiblich"
+              },
+              {
+                "key": "OTHER",
+                "name": "Divers"
+              },
+              {
+                "key": "UNKOWN",
+                "name": "Unbestimmt"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "visite",
+    "name": "Visite",
+    "fieldType": "group",
+    "childCategories": [
+      {
+        "key": "VISIT_START",
+        "name": "Visitenbeginn",
+        "fieldType": "date",
+        "type": "BETWEEN"
+      },
+      {
+        "key": "VISIT_TYPE",
+        "name": "Visitentyp",
+        "fieldType": "group",
+        "childCategories": [
+          {
+            "key": "VISIT_TYPE",
+            "name": "Type of visit",
+            "fieldType": "single-select",
+            "type": "EQUALS",
+            "criteria": [
+              {
+                "key": "SCR",
+                "name": "Screening"
+              },
+              {
+                "key": "BASE",
+                "name": "Baseline"
+              },
+              {
+                "key": "RV",
+                "name": "Regular visit (Akutphase)"
+              },
+              {
+                "key": "EOT",
+                "name": "End of treatment / Acute observation (Ende Akutphase)"
+              },
+              {
+                "key": "EBV",
+                "name": "Event based visit (Zusatzvisite aufgrund spezifischer Regeln der Studie)"
+              },
+              {
+                "key": "FU",
+                "name": "Follow-up"
+              },
+              {
+                "key": "OTHER",
+                "name": "Andere"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "VACCINATION",
+    "name": "Impfungen",
+    "fieldType": "group",
+    "childCategories": [
+      {
+        "key": "VAC_COVID",
+        "name": "Covid-19 Impfung",
+        "fieldType": "single-select",
+        "type": "EQUALS",
+        "criteria": [
+          {
+            "key": "Y",
+            "name": "Patient:in ist geimpft (ATC-Code der letzten Impfung verfügbar)"
+          },
+          {
+            "key": "Y2",
+            "name": "Patient:in ist geimpft (ATC-Code der letzten Impfung nicht verfügbar)"
+          },
+          {
+            "key": "NOAI",
+            "name": "Patient:in ist nicht geimpft"
+          }
+        ]
+      },
+      {
+        "key": "VAC_INFLUENZA",
+        "name": "Influenza Impfung",
+        "fieldType": "single-select",
+        "type": "EQUALS",
+        "criteria": [
+          {
+            "key": "YATC",
+            "name": "Patient:in ist geimpft (ATC-Code der letzten Impfung verfügbar)"
+          },
+          {
+            "key": "YNATC",
+            "name": "Patient:in ist geimpft (ATC-Code der letzten Impfung nicht verfügbar)"
+          },
+          {
+            "key": "N",
+            "name": "Patient:in ist nicht geimpft"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "TRANSPLANTATION_GROUP",
+    "name": "Organtransplantation",
+    "fieldType": "group",
+    "childCategories": [
+      {
+        "key": "TRANSPLANTATION",
+        "name": "Organtransplantation erhalten",
+        "fieldType": "single-select",
+        "type": "EQUALS",
+        "criteria": [
+          {
+            "key": "Y",
+            "name": "Ja"
+          },
+          {
+            "key": "N",
+            "name": "Nein"
+          }
+        ]
+      },
+      {
+        "key": "TRANSPLANTATION_ORGAN",
+        "name": "Transplantiertes Organ",
+        "fieldType": "single-select",
+        "type": "EQUALS",
+        "criteria": [
+          {
+            "key": "BV",
+            "name": "Blutgefäß"
+          },
+          {
+            "key": "CLN",
+            "name": "Darm"
+          },
+          {
+            "key": "AO",
+            "name": "Gehörknöchelchen"
+          },
+          {
+            "key": "SKN",
+            "name": "Haut"
+          },
+          {
+            "key": "HRT",
+            "name": "Herz"
+          },
+          {
+            "key": "HRTV",
+            "name": "Herzklappen"
+          },
+          {
+            "key": "MEN",
+            "name": "Hirnhaut"
+          },
+          {
+            "key": "COR",
+            "name": "Hornhaut (Auge)"
+          },
+          {
+            "key": "BON",
+            "name": "Knochengewebe"
+          },
+          {
+            "key": "CAR",
+            "name": "Knorpelgewebe"
+          },
+          {
+            "key": "LIV",
+            "name": "Leber"
+          },
+          {
+            "key": "LUN",
+            "name": "Lunge"
+          },
+          {
+            "key": "KID",
+            "name": "Niere"
+          },
+          {
+            "key": "PAN",
+            "name": "Pankreas"
+          },
+          {
+            "key": "TEN",
+            "name": "Sehne"
+          },
+          {
+            "key": "STE",
+            "name": "Stammzellen"
+          },
+          {
+            "key": "OTHER",
+            "name": "ein anderes Organ/Gewebe"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "ANAMNESE",
+    "name": "Anamnese",
+    "fieldType": "group",
+    "childCategories": [
+      {
+        "key": "SMOKING_STATUS",
+        "name": "Rauchen",
+        "fieldType": "single-select",
+        "type": "EQUALS",
+        "criteria": [
+          {
+            "key": "Y",
+            "name": "Ja, tägliches oder gelegentliches Rauchen (>= 1x/Monat)"
+          },
+          {
+            "key": "N",
+            "name": "Nichtraucher, niemals geraucht"
+          },
+          {
+            "key": "FS",
+            "name": "Ehemaliger Raucher, Abstinent für mehr als 6 Monate"
+          }
+        ]
+      },
+      {
+        "key": "CARDVASC_GROUP",
+        "name": "Herz-Kreislauf-Erkrankungen",
+        "fieldType": "group",
+        "childCategories": [
+          {
+            "key": "CARDVASC_HT",
+            "name": "Bluthochdruck/Arterielle Hypertonie",
+            "fieldType": "single-select",
+            "type": "EQUALS",
+            "criteria": [
+              {
+                "key": "Y",
+                "name": "Ja"
+              },
+              {
+                "key": "N",
+                "name": "Nein"
+              }
+            ]
+          },
+          {
+            "key": "CARDVASC_CHD",
+            "name": "Koronare Herzerkrankung",
+            "fieldType": "single-select",
+            "type": "EQUALS",
+            "criteria": [
+              {
+                "key": "Y",
+                "name": "Ja"
+              },
+              {
+                "key": "N",
+                "name": "Nein"
+              }
+            ]
+          },
+          {
+            "key": "CARDVASC",
+            "name": "Kardiovaskuläre Erkrankungen",
+            "fieldType": "single-select",
+            "type": "EQUALS",
+            "criteria": [
+              {
+                "key": "YHA",
+                "name": "Ja, Zustand nach Herzinfarkt"
+              },
+              {
+                "key": "YCA",
+                "name": "Ja, Herzrhythmusstörungen"
+              },
+              {
+                "key": "YHF",
+                "name": "Ja, Herzinsuffizienz"
+              },
+              {
+                "key": "YPAVK",
+                "name": "Ja, periphere arterielle Verschlusskrankheit (pAVK)"
+              },
+              {
+                "key": "YRV",
+                "name": "Ja, Zustand nach Revaskularisation"
+              },
+              {
+                "key": "YCS",
+                "name": "Ja, Carotisstenose"
+              },
+              {
+                "key": "YOTHER",
+                "name": "Ja, eine andere"
+              },
+              {
+                "key": "N",
+                "name": "Nein"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "CHR_LUNG",
+        "name": "Chronische Lungenerkrankung",
+        "fieldType": "single-select",
+        "type": "EQUALS",
+        "criteria": [
+          {
+            "key": "YA",
+            "name": "Asthma"
+          },
+          {
+            "key": "YCOP",
+            "name": "COPD"
+          },
+          {
+            "key": "YPF",
+            "name": "Lungenfibrose"
+          },
+          {
+            "key": "YPH",
+            "name": "Lungenhochdruck/pulmonale Hypertonie"
+          },
+          {
+            "key": "YOHS",
+            "name": "Obesitas-Hyperventilationssyndrom (OHS)"
+          },
+          {
+            "key": "YSA",
+            "name": "Schlafapnoe"
+          },
+          {
+            "key": "YOSAS",
+            "name": "Schlafapnoesyndrom (OSAS)"
+          },
+          {
+            "key": "YCF",
+            "name": "Cystische Fibrose"
+          },
+          {
+            "key": "YOTHER",
+            "name": "andere Lungenerkrankung"
+          },
+          {
+            "key": "N",
+            "name": "Nein"
+          }
+        ]
+      },
+      {
+        "key": "MH_KIDCHR",
+        "name": "Chronische Nierenerkrankung",
+        "fieldType": "group",
+        "childCategories": [
+          {
+            "key": "MH_KIDCHR",
+            "name": "Chronische Nierenerkrankung",
+            "fieldType": "single-select",
+            "type": "EQUALS",
+            "criteria": [
+              {
+                "key": "YH",
+                "name": "Ja, mit Hämodialyse"
+              },
+              {
+                "key": "YWOH",
+                "name": "Ja, ohne Hämodialyse"
+              },
+              {
+                "key": "N",
+                "name": "Nein"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "CHR_LIVERDIS",
+        "name": "Chronische Lebererkrankungen",
+        "fieldType": "single-select",
+        "type": "EQUALS",
+        "criteria": [
+          {
+            "key": "YFL",
+            "name": "Fettleber"
+          },
+          {
+            "key": "YLZ",
+            "name": "Leberzirrhose"
+          },
+          {
+            "key": "YCIH",
+            "name": "chronisch infektiöse Hepatitis"
+          },
+          {
+            "key": "YAL",
+            "name": "Autoimmune Lebererkrankungen"
+          },
+          {
+            "key": "YOTHER",
+            "name": "Andere Lebererkrankungen"
+          },
+          {
+            "key": "N",
+            "name": "Nein"
+          }
+        ]
+      },
+      {
+        "key": "RHEU_IMMU",
+        "name": "Rheumatolog. & Immunolog. Erkrankungen",
+        "fieldType": "single-select",
+        "type": "EQUALS",
+        "criteria": [
+          {
+            "key": "YCIBD",
+            "name": "Ja, chronisch entzündliche Darmerkrankung"
+          },
+          {
+            "key": "YRA",
+            "name": "Ja, Rheumatoide Arthritis"
+          },
+          {
+            "key": "YCG",
+            "name": "Ja, Kollagenosen"
+          },
+          {
+            "key": "YVT",
+            "name": "Ja, Vaskulitiden"
+          },
+          {
+            "key": "YCGID",
+            "name": "Ja, angeborene Immundefekte"
+          },
+          {
+            "key": "YOTHER",
+            "name": "Ja, eine andere"
+          },
+          {
+            "key": "N",
+            "name": "Nein"
+          }
+        ]
+      },
+      {
+        "key": "CHR_MYOBAKT",
+        "name": "Chronische Mykobakteriose",
+        "fieldType": "single-select",
+        "type": "EQUALS",
+        "criteria": [
+          {
+            "key": "YT",
+            "name": "Ja, Tuberkulose"
+          },
+          {
+            "key": "YOTHER",
+            "name": "Ja, eine andere Mykobakteriose"
+          },
+          {
+            "key": "N",
+            "name": "Nein"
+          }
+        ]
+      },
+      {
+        "key": "MALARIA",
+        "name": "Malaria",
+        "fieldType": "single-select",
+        "type": "EQUALS",
+        "criteria": [
+          {
+            "key": "Y",
+            "name": "Ja"
+          },
+          {
+            "key": "N",
+            "name": "Nein"
+          }
+        ]
+      },
+      {
+        "key": "MH_DYSLIP",
+        "name": "Dyslipidämie",
+        "fieldType": "single-select",
+        "type": "EQUALS",
+        "criteria": [
+          {
+            "key": "Y",
+            "name": "Ja"
+          },
+          {
+            "key": "N",
+            "name": "Nein"
+          }
+        ]
+      },
+      {
+        "key": "MH_PSY",
+        "name": "Psychische Erkrankung",
+        "fieldType": "single-select",
+        "type": "EQUALS",
+        "criteria": [
+          {
+            "key": "Y",
+            "name": "Ja"
+          },
+          {
+            "key": "N",
+            "name": "Nein"
+          }
+        ]
+      },
+      {
+        "key": "CHR_VIRUS",
+        "name": "Chronische Virusinfektionen",
+        "fieldType": "group",
+        "childCategories": [
+          {
+            "key": "CHR_VIRUS_HIV",
+            "name": "HIV",
+            "fieldType": "single-select",
+            "type": "EQUALS",
+            "criteria": [
+              {
+                "key": "Y",
+                "name": "Ja"
+              },
+              {
+                "key": "N",
+                "name": "Nein"
+              }
+            ]
+          },
+          {
+            "key": "CHR_VIRUS_HBV",
+            "name": "HBV",
+            "fieldType": "single-select",
+            "type": "EQUALS",
+            "criteria": [
+              {
+                "key": "Y",
+                "name": "Ja"
+              },
+              {
+                "key": "N",
+                "name": "Nein"
+              }
+            ]
+          },
+          {
+            "key": "CHR_VIRUS_HCV",
+            "name": "HCV",
+            "fieldType": "single-select",
+            "type": "EQUALS",
+            "criteria": [
+              {
+                "key": "Y",
+                "name": "Ja"
+              },
+              {
+                "key": "N",
+                "name": "Nein"
+              }
+            ]
+          },
+          {
+            "key": "CHR_VIRUS_OTHER",
+            "name": "Andere",
+            "fieldType": "single-select",
+            "type": "EQUALS",
+            "criteria": [
+              {
+                "key": "Y",
+                "name": "Ja"
+              },
+              {
+                "key": "N",
+                "name": "Nein"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "NEURO",
+        "name": "Chronische Neurologische Erkrankungen",
+        "fieldType": "single-select",
+        "type": "EQUALS",
+        "criteria": [
+          {
+            "key": "YMP",
+            "name": "M. Parkinson"
+          },
+          {
+            "key": "YDM",
+            "name": "Demenz"
+          },
+          {
+            "key": "YMS",
+            "name": "Multiple Sklerose"
+          },
+          {
+            "key": "YNE",
+            "name": "Neuromuskuläre Erkrankungen"
+          },
+          {
+            "key": "YOTH",
+            "name": "Andere"
+          },
+          {
+            "key": "N",
+            "name": "Nein"
+          }
+        ]
+      },
+      {
+        "key": "DIABETES",
+        "name": "Diabetes",
+        "fieldType": "single-select",
+        "type": "EQUALS",
+        "criteria": [
+          {
+            "key": "1",
+            "name": "Typ 1"
+          },
+          {
+            "key": "2A",
+            "name": "Typ 2A - mit Insulin"
+          },
+          {
+            "key": "2B",
+            "name": "Typ 2B - ohne Insulin"
+          },
+          {
+            "key": "3",
+            "name": "Typ 3"
+          },
+          {
+            "key": "4",
+            "name": "Typ 4/Gestationsdiabetes"
+          },
+          {
+            "key": "N",
+            "name": "Nein"
+          }
+        ]
+      },
+      {
+        "key": "TUMOR",
+        "name": "Maligne Tumorerkrankung",
+        "fieldType": "group",
+        "childCategories": [
+          {
+            "key": "TUMOR_ACTIVE",
+            "name": "Maligner Tumor",
+            "fieldType": "single-select",
+            "type": "EQUALS",
+            "criteria": [
+              {
+                "key": "A",
+                "name": "Aktiv"
+              },
+              {
+                "key": "IR",
+                "name": "In Remission"
+              },
+              {
+                "key": "N",
+                "name": "Nein"
+              }
+            ]
+          },
+          {
+            "key": "TUMOR_MORPHOLOGY",
+            "name": "Morphologie des malignen Tumors",
+            "fieldType": "single-select",
+            "type": "EQUALS",
+            "criteria": [
+              {
+                "key": "S",
+                "name": "Solider Tumor"
+              },
+              {
+                "key": "NS",
+                "name": "Nicht solider Tumor"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "CLIN_CONF_INF",
+    "name": "Klinisch gesicherte Infektion",
+    "fieldType": "group",
+    "childCategories": [
+      {
+        "key": "CLINICAL_INFECTION",
+        "name": "Art der Infektion",
+        "fieldType": "single-select",
+        "type": "EQUALS",
+        "system": "",
+        "criteria": [
+          {
+            "key": "BSI",
+            "name": "Blutstrominfektion"
+          },
+          {
+            "key": "PNE",
+            "name": "Pneumonie"
+          },
+          {
+            "key": "HWI",
+            "name": "Harnwegsinfektion"
+          },
+          {
+            "key": "ZNS",
+            "name": "ZNS Infektion"
+          },
+          {
+            "key": "IAI",
+            "name": "Intraabdominelle Infektion"
+          },
+          {
+            "key": "WUI",
+            "name": "Wundinfektion"
+          },
+          {
+            "key": "OTHER",
+            "name": "Andere"
+          },
+          {
+            "key": "N",
+            "name": "Nein"
+          }
+        ]
+      },
+      {
+        "key": "PTG_GENUS",
+        "name": "Erreger: Gattung",
+        "fieldType": "autocomplete",
+        "type": "EQUALS",
+        "criteria": [
+          {
+            "key": "ACINETOBACTER",
+            "name": "Acinetobacter"
+          },
+          {
+            "key": "ACTINOBACILLUS",
+            "name": "Actinobacillus"
+          },
+          {
+            "key": "AEROCOCCUS",
+            "name": "Aerococcus"
+          },
+          {
+            "key": "AEROMONAS",
+            "name": "Aeromonas"
+          },
+          {
+            "key": "ANAPLASMA",
+            "name": "Anaplasma"
+          },
+          {
+            "key": "BACILLUS",
+            "name": "Bacillus"
+          },
+          {
+            "key": "BACTEROIDES",
+            "name": "Bacteroides"
+          },
+          {
+            "key": "BARTONELLA",
+            "name": "Bartonella"
+          },
+          {
+            "key": "BORDETELLA",
+            "name": "Bordetella"
+          },
+          {
+            "key": "BORRELIA",
+            "name": "Borrelia"
+          },
+          {
+            "key": "BRUCELLA",
+            "name": "Brucella"
+          },
+          {
+            "key": "BURKHOLDERIA",
+            "name": "Burkholderia"
+          },
+          {
+            "key": "CAMPYLOBACTER",
+            "name": "Campylobacter"
+          },
+          {
+            "key": "CHLAMYDIA",
+            "name": "Chlamydia"
+          },
+          {
+            "key": "CHLAMYDOPHILA",
+            "name": "Chlamydophila"
+          },
+          {
+            "key": "CLOSTRIDIOIDES-CLOSTRIDIUM",
+            "name": "Clostridioides (Clostridium)"
+          },
+          {
+            "key": "CLOSTRIDIUM",
+            "name": "Clostridium"
+          },
+          {
+            "key": "COXIELLA",
+            "name": "Coxiella"
+          },
+          {
+            "key": "EHEC",
+            "name": "EHEC"
+          },
+          {
+            "key": "EHRLICHIA",
+            "name": "Ehrlichia"
+          },
+          {
+            "key": "ENTEROBACTER",
+            "name": "Enterobacter"
+          },
+          {
+            "key": "ENTEROCOCCUS",
+            "name": "Enterococcus"
+          },
+          {
+            "key": "ESBL",
+            "name": "ESBL"
+          },
+          {
+            "key": "ESCHERICHIA",
+            "name": "Escherichia"
+          },
+          {
+            "key": "FLAVIMONAS",
+            "name": "Flavimonas"
+          },
+          {
+            "key": "FRANCISELLA",
+            "name": "Francisella"
+          },
+          {
+            "key": "FUSOBACTERIUM",
+            "name": "Fusobacterium"
+          },
+          {
+            "key": "HAEMOPHILUS",
+            "name": "Haemophilus"
+          },
+          {
+            "key": "HELICOBACTER",
+            "name": "Helicobacter"
+          },
+          {
+            "key": "HUS",
+            "name": "HUS"
+          },
+          {
+            "key": "KLEBSIELLA",
+            "name": "Klebsiella"
+          },
+          {
+            "key": "LACTOBACILLUS",
+            "name": "Lactobacillus"
+          },
+          {
+            "key": "LEGIONELLA",
+            "name": "Legionella"
+          },
+          {
+            "key": "LEPTOSPIRA",
+            "name": "Leptospira"
+          },
+          {
+            "key": "LISTERIA",
+            "name": "Listeria"
+          },
+          {
+            "key": "MDR-TB",
+            "name": "MDR-TB"
+          },
+          {
+            "key": "MORAXELLA",
+            "name": "Moraxella"
+          },
+          {
+            "key": "MORAXELLA-BRANHAMELLA",
+            "name": "Moraxella (Branhamella)"
+          },
+          {
+            "key": "MRSA",
+            "name": "MRSA"
+          },
+          {
+            "key": "MYCOBACTERIUM",
+            "name": "Mycobacterium"
+          },
+          {
+            "key": "MYCOPLASMA",
+            "name": "Mycoplasma"
+          },
+          {
+            "key": "NEISSERIA",
+            "name": "Neisseria"
+          },
+          {
+            "key": "NOCARDIA",
+            "name": "Nocardia"
+          },
+          {
+            "key": "PANTOEA",
+            "name": "Pantoea"
+          },
+          {
+            "key": "PASTEURELLA",
+            "name": "Pasteurella"
+          },
+          {
+            "key": "PORPHYROMONAS",
+            "name": "Porphyromonas"
+          },
+          {
+            "key": "PREVOTELLA",
+            "name": "Prevotella"
+          },
+          {
+            "key": "PROPIONIBACTERIUM",
+            "name": "Propionibacterium"
+          },
+          {
+            "key": "PROTEUS",
+            "name": "Proteus"
+          },
+          {
+            "key": "PSEUDOMONAS",
+            "name": "Pseudomonas"
+          },
+          {
+            "key": "SALMONELLA",
+            "name": "Salmonella"
+          },
+          {
+            "key": "SERRATIA",
+            "name": "Serratia"
+          },
+          {
+            "key": "SHIGELLA",
+            "name": "Shigella"
+          },
+          {
+            "key": "STAPHYLOCOCCUS",
+            "name": "Staphylococcus"
+          },
+          {
+            "key": "STEC",
+            "name": "STEC"
+          },
+          {
+            "key": "STENOTROPHOMONAS",
+            "name": "Stenotrophomonas"
+          },
+          {
+            "key": "STREPTOCOCCUS",
+            "name": "Streptococcus"
+          },
+          {
+            "key": "TREPONEMA",
+            "name": "Treponema"
+          },
+          {
+            "key": "UREAPLASMA",
+            "name": "Ureaplasma"
+          },
+          {
+            "key": "VIBRIO",
+            "name": "Vibrio"
+          },
+          {
+            "key": "VRE",
+            "name": "VRE"
+          },
+          {
+            "key": "XDR-TB",
+            "name": "XDR-TB"
+          },
+          {
+            "key": "YERSINIA",
+            "name": "Yersinia"
+          },
+          {
+            "key": "OTHER",
+            "name": "Eine andere Erregergattung"
+          }
+        ]
+      },
+      {
+        "key": "PTG_SPECIES",
+        "name": "Erreger: Spezies",
+        "fieldType": "autocomplete",
+        "type": "EQUALS",
+        "criteria": [
+          {
+            "key": "ABSCESSUS",
+            "name": "abscessus"
+          },
+          {
+            "key": "ACNES",
+            "name": "acnes"
+          },
+          {
+            "key": "ACTINOMYCETEMCOMITANS",
+            "name": "actinomycetemcomitans"
+          },
+          {
+            "key": "AEROGENES",
+            "name": "aerogenes"
+          },
+          {
+            "key": "AERUGINOSA",
+            "name": "aeruginosa"
+          },
+          {
+            "key": "AGALACTIAE",
+            "name": "agalactiae"
+          },
+          {
+            "key": "AGGLOMERANS",
+            "name": "agglomerans"
+          },
+          {
+            "key": "ALGINOLYTICUS",
+            "name": "alginolyticus"
+          },
+          {
+            "key": "ANTHRACIS",
+            "name": "anthracis"
+          },
+          {
+            "key": "AUREUS",
+            "name": "aureus"
+          },
+          {
+            "key": "AVIUM",
+            "name": "avium"
+          },
+          {
+            "key": "BAUMANNII",
+            "name": "baumannii"
+          },
+          {
+            "key": "BOTULINUM",
+            "name": "botulinum"
+          },
+          {
+            "key": "BOVIS",
+            "name": "bovis"
+          },
+          {
+            "key": "BURGDORFERI",
+            "name": "burgdorferi"
+          },
+          {
+            "key": "BURNETII",
+            "name": "burnetii"
+          },
+          {
+            "key": "CATARRHALIS",
+            "name": "catarrhalis"
+          },
+          {
+            "key": "CEPACIA",
+            "name": "cepacia"
+          },
+          {
+            "key": "CEREUS",
+            "name": "cereus"
+          },
+          {
+            "key": "CHIMAERA",
+            "name": "chimaera"
+          },
+          {
+            "key": "CHOLERAE",
+            "name": "cholerae"
+          },
+          {
+            "key": "CHOLERAESUIS",
+            "name": "choleraesuis"
+          },
+          {
+            "key": "CLOACAE",
+            "name": "cloacae"
+          },
+          {
+            "key": "CLOACAE-KOMPLEX",
+            "name": "cloacae Komplex"
+          },
+          {
+            "key": "COLI",
+            "name": "coli"
+          },
+          {
+            "key": "DIFFICILE",
+            "name": "difficile"
+          },
+          {
+            "key": "DYSGALACTIAE",
+            "name": "dysgalactiae"
+          },
+          {
+            "key": "ENTERITIDIS",
+            "name": "enteritidis"
+          },
+          {
+            "key": "ENTEROCOLITICA",
+            "name": "enterocolitica"
+          },
+          {
+            "key": "EPIDERMIDIS",
+            "name": "epidermidis"
+          },
+          {
+            "key": "EWINGII",
+            "name": "ewingii"
+          },
+          {
+            "key": "FAECALIS",
+            "name": "faecalis"
+          },
+          {
+            "key": "FAECIUM",
+            "name": "faecium"
+          },
+          {
+            "key": "FLEXNERI",
+            "name": "flexneri"
+          },
+          {
+            "key": "FLUORESCENS",
+            "name": "fluorescens"
+          },
+          {
+            "key": "FORTUITUM",
+            "name": "fortuitum"
+          },
+          {
+            "key": "FRAGILIS",
+            "name": "fragilis"
+          },
+          {
+            "key": "GENITALIUM",
+            "name": "genitalium"
+          },
+          {
+            "key": "GINGIVALIS",
+            "name": "gingivalis"
+          },
+          {
+            "key": "GONORRHOEAE",
+            "name": "gonorrhoeae"
+          },
+          {
+            "key": "GORDONAE",
+            "name": "gordonae"
+          },
+          {
+            "key": "HAEMOLYTICUS",
+            "name": "haemolyticus"
+          },
+          {
+            "key": "HENSELAE",
+            "name": "henselae"
+          },
+          {
+            "key": "HERMANNII",
+            "name": "hermannii"
+          },
+          {
+            "key": "HOMINIS",
+            "name": "hominis"
+          },
+          {
+            "key": "HYDROPHILA",
+            "name": "hydrophila"
+          },
+          {
+            "key": "INFLUENZAE",
+            "name": "influenzae"
+          },
+          {
+            "key": "INTERMEDIA",
+            "name": "intermedia"
+          },
+          {
+            "key": "INTERROGANS",
+            "name": "interrogans"
+          },
+          {
+            "key": "JEJUNI",
+            "name": "jejuni"
+          },
+          {
+            "key": "LEPRAE",
+            "name": "leprae"
+          },
+          {
+            "key": "LICHENIFORMIS",
+            "name": "licheniformis"
+          },
+          {
+            "key": "LUGDUNENSIS",
+            "name": "lugdunensis"
+          },
+          {
+            "key": "MALTOPHILIA",
+            "name": "maltophilia"
+          },
+          {
+            "key": "MARCESCENS",
+            "name": "marcescens"
+          },
+          {
+            "key": "MARINUM",
+            "name": "marinum"
+          },
+          {
+            "key": "MELITENSIS",
+            "name": "melitensis"
+          },
+          {
+            "key": "MENINGITIDIS",
+            "name": "meningitidis"
+          },
+          {
+            "key": "MIRABILIS",
+            "name": "mirabilis"
+          },
+          {
+            "key": "MITIS",
+            "name": "mitis"
+          },
+          {
+            "key": "MONOCYTOGENES",
+            "name": "monocytogenes"
+          },
+          {
+            "key": "MULTOCIDA",
+            "name": "multocida"
+          },
+          {
+            "key": "MUTANS",
+            "name": "mutans"
+          },
+          {
+            "key": "OTHER",
+            "name": "eine andere Erregerspezies"
+          }
+        ]
+      },
+      {
+        "key": "ANTIBIOGRAM",
+        "name": "Antibiogramm",
+        "fieldType": "group",
+        "childCategories": [
+          {
+            "key": "PTG_AB_METHOD",
+            "name": "Methode",
+            "fieldType": "single-select",
+            "type": "EQUALS",
+            "criteria": [
+              {
+                "key": "AGARDIFFUSION",
+                "name": "Agardiffusion (Disk)"
+              },
+              {
+                "key": "ELLIPSOID-TEST",
+                "name": "E-Test (Ellipsoid-Test)"
+              },
+              {
+                "key": "AGARDILUTION",
+                "name": "Agardilution"
+              },
+              {
+                "key": "MIKROBOUILLON",
+                "name": "Mikrobouillondilution"
+              },
+              {
+                "key": "AUTO-AST",
+                "name": "Automatisierte AST (z. B. VITEK 2)"
+              },
+              {
+                "key": "GENE-RESISTENCE",
+                "name": "Molekularbiologisch (Resistenzgene)"
+              },
+              {
+                "key": "OTHER",
+                "name": "Eine andere Methode"
+              }
+            ]
+          },
+          {
+            "key": "PTG_AB_AGENT",
+            "name": "Wirkstoff",
+            "fieldType": "autocomplete",
+            "type": "EQUALS",
+            "criteria": [
+              {
+                "key": "AMIKACIN",
+                "name": "Amikacin"
+              },
+              {
+                "key": "AMOXICILLIN",
+                "name": "Amoxicillin"
+              },
+              {
+                "key": "AMOXICILLIN_CLAVULANSAEURE",
+                "name": "Amoxicillin/Clavulansäure"
+              },
+              {
+                "key": "AMPICILLIN",
+                "name": "Ampicillin"
+              },
+              {
+                "key": "AMPICILLIN_SULBACTAM",
+                "name": "Ampicillin/Sulbactam"
+              },
+              {
+                "key": "ATOVAQUONE",
+                "name": "Atovaquone"
+              },
+              {
+                "key": "AZITHROMYCIN",
+                "name": "Azithromycin"
+              },
+              {
+                "key": "AZTREONAM",
+                "name": "Aztreonam"
+              },
+              {
+                "key": "CEFAZOLIN",
+                "name": "Cefazolin"
+              },
+              {
+                "key": "CEFEPIM",
+                "name": "Cefepim"
+              },
+              {
+                "key": "CEFOTAXIM",
+                "name": "Cefotaxim"
+              },
+              {
+                "key": "CEFPODOXIM",
+                "name": "Cefpodoxim"
+              },
+              {
+                "key": "CEFTAROLIN",
+                "name": "Ceftarolin"
+              },
+              {
+                "key": "CEFTAZIDIM",
+                "name": "Ceftazidim"
+              },
+              {
+                "key": "CEFTAZIDIM_AVIBACTAM",
+                "name": "Ceftazidim/Avibactam"
+              },
+              {
+                "key": "CEFTOLOZAN_TAZOBACTAM",
+                "name": "Ceftolozan/Tazobactam"
+              },
+              {
+                "key": "CEFTRIAXON",
+                "name": "Ceftriaxon"
+              },
+              {
+                "key": "CEFUROXIM",
+                "name": "Cefuroxim"
+              },
+              {
+                "key": "CHLORAMPHENICOL",
+                "name": "Chloramphenicol"
+              },
+              {
+                "key": "CIPROFLOXACIN",
+                "name": "Ciprofloxacin"
+              },
+              {
+                "key": "CLARITHROMYCIN",
+                "name": "Clarithromycin"
+              },
+              {
+                "key": "CLINDAMYCIN",
+                "name": "Clindamycin"
+              },
+              {
+                "key": "COLISTIN",
+                "name": "Colistin"
+              },
+              {
+                "key": "COTRIMOXAZOL",
+                "name": "Cotrimoxazol"
+              },
+              {
+                "key": "DAPSON",
+                "name": "Dapson"
+              },
+              {
+                "key": "DAPTOMYCIN",
+                "name": "Daptomycin"
+              },
+              {
+                "key": "ERTAPENEM",
+                "name": "Ertapenem"
+              },
+              {
+                "key": "ERYTHROMYCIN",
+                "name": "Erythromycin"
+              },
+              {
+                "key": "ETHAMBUTOL",
+                "name": "Ethambutol"
+              },
+              {
+                "key": "FLUCLOXACILLIN",
+                "name": "Flucloxacillin"
+              },
+              {
+                "key": "FOSFOMYCIN",
+                "name": "Fosfomycin"
+              },
+              {
+                "key": "FUSIDINSAEURE",
+                "name": "Fusidinsäure"
+              },
+              {
+                "key": "GENTAMICIN",
+                "name": "Gentamicin"
+              },
+              {
+                "key": "GENTAMICIN_HIGHLEVEL",
+                "name": "Gentamicin High Level"
+              },
+              {
+                "key": "IMIPENEM",
+                "name": "Imipenem"
+              },
+              {
+                "key": "ISONIAZID",
+                "name": "Isoniazid"
+              },
+              {
+                "key": "LEVOFLOXACIN",
+                "name": "Levofloxacin"
+              },
+              {
+                "key": "LINEZOLID",
+                "name": "Linezolid"
+              },
+              {
+                "key": "MEROPENEM",
+                "name": "Meropenem"
+              },
+              {
+                "key": "METRONIDAZOL",
+                "name": "Metronidazol"
+              },
+              {
+                "key": "MINOCYCLIN",
+                "name": "Minocyclin"
+              },
+              {
+                "key": "MOXIFLOXACIN",
+                "name": "Moxifloxacin"
+              },
+              {
+                "key": "MUPIROCIN",
+                "name": "Mupirocin"
+              },
+              {
+                "key": "NITROFURANTOIN",
+                "name": "Nitrofurantoin"
+              },
+              {
+                "key": "OXACILLIN",
+                "name": "Oxacillin"
+              },
+              {
+                "key": "PENICILLIN",
+                "name": "Penicillin"
+              },
+              {
+                "key": "PENICILLIN_G",
+                "name": "Penicillin G"
+              },
+              {
+                "key": "PIPERACILLIN",
+                "name": "Piperacillin"
+              },
+              {
+                "key": "PIPERACILLIN_TAZOBACTAM",
+                "name": "Piperacillin/Tazobactam"
+              },
+              {
+                "key": "PYRAZINAMID",
+                "name": "Pyrazinamid"
+              },
+              {
+                "key": "RIFAMPICIN",
+                "name": "Rifampicin"
+              },
+              {
+                "key": "STREPTOMYCIN",
+                "name": "Streptomycin"
+              },
+              {
+                "key": "TEICOPLANIN",
+                "name": "Teicoplanin"
+              },
+              {
+                "key": "TETRACYCLIN",
+                "name": "Tetracyclin"
+              },
+              {
+                "key": "TIGECYCLIN",
+                "name": "Tigecyclin"
+              },
+              {
+                "key": "TOBRAMYCIN",
+                "name": "Tobramycin"
+              },
+              {
+                "key": "VANCOMYCIN",
+                "name": "Vancomycin"
+              },
+              {
+                "key": "OTHER",
+                "name": "Ein anderer Wirkstoff"
+              }
+            ]
+          },
+          {
+            "key": "PTG_AB_RESULT",
+            "name": "Ergebnis",
+            "fieldType": "single-select",
+            "type": "EQUALS",
+            "criteria": [
+              {
+                "key": "SENSI",
+                "name": "Sensibel"
+              },
+              {
+                "key": "INTER",
+                "name": "Intermediär"
+              },
+              {
+                "key": "RESIS",
+                "name": "Resistent"
+              },
+              {
+                "key": "NOTST",
+                "name": "Nicht getestet"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "VITAL_SIGNS",
+    "name": "Vitalparameter",
+    "fieldType": "group",
+    "childCategories": [
+      {
+        "key": "VITAL_BPS",
+        "name": "Blutdruck systolisch",
+        "fieldType": "number",
+        "type": "BETWEEN",
+        "min": 0,
+        "max": 300,
+        "unitText": "mmHg"
+      },
+      {
+        "key": "VITAL_BPD",
+        "name": "Blutdruck diastolisch",
+        "fieldType": "number",
+        "type": "BETWEEN",
+        "min": 0,
+        "max": 200,
+        "unitText": "mmHg"
+      },
+      {
+        "key": "VITAL_HR",
+        "name": "Herzfrequenz",
+        "fieldType": "number",
+        "type": "BETWEEN",
+        "min": 0,
+        "max": 300,
+        "unitText": "/min"
+      },
+      {
+        "key": "VITAL_RR",
+        "name": "Atemfrequenz",
+        "fieldType": "number",
+        "type": "BETWEEN",
+        "min": 0,
+        "max": 80,
+        "unitText": "/min"
+      },
+      {
+        "key": "VITAL_POS",
+        "name": "Periphere Sauerstoffsättigung",
+        "fieldType": "number",
+        "type": "BETWEEN",
+        "min": 0,
+        "max": 100,
+        "unitText": "%"
+      },
+      {
+        "key": "VITAL_TEMP",
+        "name": "Körpertemperatur",
+        "fieldType": "number",
+        "type": "BETWEEN",
+        "min": 25,
+        "max": 45,
+        "unitText": "°C"
+      }
+    ]
+  },
+  {
+    "key": "SYMPTOMS",
+    "name": "Symptome",
+    "fieldType": "group",
+    "childCategories": [
+      {
+        "key": "SYMPTOMS_Q",
+        "name": "Aktuell Symptome vorhanden",
+        "fieldType": "single-select",
+        "type": "EQUALS",
+        "criteria": [
+          {
+            "key": "Y",
+            "name": "Ja"
+          },
+          {
+            "key": "N",
+            "name": "Nein"
+          }
+        ]
+      },
+      {
+        "key": "SYMPTOMS_FEVER",
+        "name": "Fieber",
+        "fieldType": "single-select",
+        "type": "EQUALS",
+        "criteria": [
+          {
+            "key": "Y",
+            "name": "Ja"
+          },
+          {
+            "key": "N",
+            "name": "Nein"
+          }
+        ]
+      },
+      {
+        "key": "SYMPTOMS_CHILLS",
+        "name": "Schüttelfrost",
+        "fieldType": "single-select",
+        "type": "EQUALS",
+        "criteria": [
+          {
+            "key": "Y",
+            "name": "Ja"
+          },
+          {
+            "key": "N",
+            "name": "Nein"
+          }
+        ]
+      },
+      {
+        "key": "SYMPTOMS_EXCESSPERSPIRATION",
+        "name": "Übermäßiges Schwitzen",
+        "fieldType": "single-select",
+        "type": "EQUALS",
+        "criteria": [
+          {
+            "key": "Y",
+            "name": "Ja"
+          },
+          {
+            "key": "N",
+            "name": "Nein"
+          }
+        ]
+      },
+      {
+        "key": "SYMPTOMS_THORACICPAIN",
+        "name": "Brustschmerzen",
+        "fieldType": "single-select",
+        "type": "EQUALS",
+        "criteria": [
+          {
+            "key": "Y",
+            "name": "Ja"
+          },
+          {
+            "key": "N",
+            "name": "Nein"
+          }
+        ]
+      },
+      {
+        "key": "SYMPTOMS_RESPDISTRESS",
+        "name": "Kurzatmigkeit (Dyspnoe)",
+        "fieldType": "single-select",
+        "type": "EQUALS",
+        "criteria": [
+          {
+            "key": "Y",
+            "name": "Ja"
+          },
+          {
+            "key": "N",
+            "name": "Nein"
+          }
+        ]
+      },
+      {
+        "key": "SYMPTOMS_BREATHINGPAIN",
+        "name": "Schmerzen beim Atmen",
+        "fieldType": "single-select",
+        "type": "EQUALS",
+        "criteria": [
+          {
+            "key": "Y",
+            "name": "Ja"
+          },
+          {
+            "key": "N",
+            "name": "Nein"
+          }
+        ]
+      },
+      {
+        "key": "SYMPTOMS_COUGH",
+        "name": "Husten",
+        "fieldType": "single-select",
+        "type": "EQUALS",
+        "criteria": [
+          {
+            "key": "Y",
+            "name": "Ja"
+          },
+          {
+            "key": "N",
+            "name": "Nein"
+          }
+        ]
+      },
+      {
+        "key": "SYMPTOMS_RESPOTHER",
+        "name": "Andere Atemwegsbeschwerden (Nicht: Kurzatmigkeit, Schmerzen beim Atmen, Brustschmerzen, Husten)",
+        "fieldType": "single-select",
+        "type": "EQUALS",
+        "criteria": [
+          {
+            "key": "Y",
+            "name": "Ja"
+          },
+          {
+            "key": "N",
+            "name": "Nein"
+          }
+        ]
+      },
+      {
+        "key": "SYMPTOMS_HEADACHE",
+        "name": "Kopfschmerzen",
+        "fieldType": "single-select",
+        "type": "EQUALS",
+        "criteria": [
+          {
+            "key": "Y",
+            "name": "Ja"
+          },
+          {
+            "key": "N",
+            "name": "Nein"
+          }
+        ]
+      },
+      {
+        "key": "SYMPTOMS_FATIGUE",
+        "name": "Müdigkeit/Fatigue",
+        "fieldType": "single-select",
+        "type": "EQUALS",
+        "criteria": [
+          {
+            "key": "Y",
+            "name": "Ja"
+          },
+          {
+            "key": "N",
+            "name": "Nein"
+          }
+        ]
+      },
+      {
+        "key": "SYMPTOMS_RHINITIS",
+        "name": "Nasenschleimhautentzündung",
+        "fieldType": "single-select",
+        "type": "EQUALS",
+        "criteria": [
+          {
+            "key": "Y",
+            "name": "Ja"
+          },
+          {
+            "key": "N",
+            "name": "Nein"
+          }
+        ]
+      },
+      {
+        "key": "SYMPTOMS_DIARRHEA",
+        "name": "Durchfall",
+        "fieldType": "single-select",
+        "type": "EQUALS",
+        "criteria": [
+          {
+            "key": "Y",
+            "name": "Ja"
+          },
+          {
+            "key": "N",
+            "name": "Nein"
+          }
+        ]
+      },
+      {
+        "key": "SYMPTOMS_NAUSEA",
+        "name": "Übelkeit",
+        "fieldType": "single-select",
+        "type": "EQUALS",
+        "criteria": [
+          {
+            "key": "Y",
+            "name": "Ja"
+          },
+          {
+            "key": "N",
+            "name": "Nein"
+          }
+        ]
+      },
+      {
+        "key": "SYMPTOMS_STOMACHACHE",
+        "name": "Bauchschmerzen",
+        "fieldType": "single-select",
+        "type": "EQUALS",
+        "criteria": [
+          {
+            "key": "Y",
+            "name": "Ja"
+          },
+          {
+            "key": "N",
+            "name": "Nein"
+          }
+        ]
+      },
+      {
+        "key": "SYMPTOMS_ANOSMIA",
+        "name": "Geruchsminderung",
+        "fieldType": "single-select",
+        "type": "EQUALS",
+        "criteria": [
+          {
+            "key": "Y",
+            "name": "Ja"
+          },
+          {
+            "key": "N",
+            "name": "Nein"
+          }
+        ]
+      },
+      {
+        "key": "SYMPTOMS_MYALGIA",
+        "name": "Muskelschmerzen",
+        "fieldType": "single-select",
+        "type": "EQUALS",
+        "criteria": [
+          {
+            "key": "Y",
+            "name": "Ja"
+          },
+          {
+            "key": "N",
+            "name": "Nein"
+          }
+        ]
+      },
+      {
+        "key": "SYMPTOMS_JAUNDICE",
+        "name": "Gelbsucht/Ikterus",
+        "fieldType": "single-select",
+        "type": "EQUALS",
+        "criteria": [
+          {
+            "key": "Y",
+            "name": "Ja"
+          },
+          {
+            "key": "N",
+            "name": "Nein"
+          }
+        ]
+      },
+      {
+        "key": "SYMPTOMS_RASH",
+        "name": "Hautausschlag",
+        "fieldType": "single-select",
+        "type": "EQUALS",
+        "criteria": [
+          {
+            "key": "Y",
+            "name": "Ja"
+          },
+          {
+            "key": "N",
+            "name": "Nein"
+          }
+        ]
+      },
+      {
+        "key": "SYMPTOMS_LYMPHADENOPATHY",
+        "name": "Lymphknotenvergrößerung/Lymphadenopathie",
+        "fieldType": "single-select",
+        "type": "EQUALS",
+        "criteria": [
+          {
+            "key": "Y",
+            "name": "Ja"
+          },
+          {
+            "key": "N",
+            "name": "Nein"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "COMPLICATION",
+    "name": "Komplikationen",
+    "fieldType": "group",
+    "childCategories": [
+      {
+        "key": "COMPLICATIONS",
+        "name": "Lebensbedrohliche Komplikation",
+        "fieldType": "single-select",
+        "type": "EQUALS",
+        "criteria": [
+          {
+            "key": "REA",
+            "name": "Reanimation"
+          },
+          {
+            "key": "KAR",
+            "name": "Kardiokonversion"
+          },
+          {
+            "key": "INT",
+            "name": "Ungeplante Intubation und Beatmung"
+          },
+          {
+            "key": "HOS",
+            "name": "Ungeplante Hospitalisierung"
+          },
+          {
+            "key": "DIA",
+            "name": "Akutes dialysepflichtiges Nierenversagen"
+          },
+          {
+            "key": "LAE",
+            "name": "Lungenarterienembolie"
+          },
+          {
+            "key": "STR",
+            "name": "Schlaganfall/Stroke"
+          },
+          {
+            "key": "OTHER",
+            "name": "Anderes lebensbedrohliches Ereignis"
+          },
+          {
+            "key": "ECMO",
+            "name": "Extrakorporale Oxygenierung/Decarboxylierung (ECMO)"
+          },
+          {
+            "key": "N",
+            "name": "Keine"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "MEDICATION",
+    "name": "Medikation",
+    "fieldType": "group",
+    "childCategories": [
+      {
+        "key": "MEDS",
+        "name": "Medikation allgemein (Filterfrage)",
+        "fieldType": "single-select",
+        "type": "EQUALS",
+        "criteria": [
+          {
+            "key": "Y",
+            "name": "Ja"
+          },
+          {
+            "key": "N",
+            "name": "Nein"
+          }
+        ]
+      },
+      {
+        "key": "MEDS_IMMUNSUPPR",
+        "name": "Immunsuppressiva",
+        "fieldType": "single-select",
+        "type": "EQUALS",
+        "criteria": [
+          {
+            "key": "Y",
+            "name": "Ja"
+          },
+          {
+            "key": "N",
+            "name": "Nein"
+          }
+        ]
+      },
+      {
+        "key": "MEDS_CORTISONE",
+        "name": "Kortison",
+        "fieldType": "single-select",
+        "type": "EQUALS",
+        "criteria": [
+          {
+            "key": "Y",
+            "name": "Ja"
+          },
+          {
+            "key": "N",
+            "name": "Nein"
+          }
+        ]
+      },
+      {
+        "key": "MEDS_ANTIHYPERTENSIVES",
+        "name": "Antihypertensiva",
+        "fieldType": "single-select",
+        "type": "EQUALS",
+        "criteria": [
+          {
+            "key": "Y",
+            "name": "Ja"
+          },
+          {
+            "key": "N",
+            "name": "Nein"
+          }
+        ]
+      },
+      {
+        "key": "MEDS_INSULIN",
+        "name": "Insulin",
+        "fieldType": "single-select",
+        "type": "EQUALS",
+        "criteria": [
+          {
+            "key": "Y",
+            "name": "Ja"
+          },
+          {
+            "key": "N",
+            "name": "Nein"
+          }
+        ]
+      },
+      {
+        "key": "MEDS_ASTHMA",
+        "name": "Asthma",
+        "fieldType": "single-select",
+        "type": "EQUALS",
+        "criteria": [
+          {
+            "key": "Y",
+            "name": "Ja"
+          },
+          {
+            "key": "N",
+            "name": "Nein"
+          }
+        ]
+      },
+      {
+        "key": "MEDS_ANTIHISTAMINES",
+        "name": "Antihistaminika",
+        "fieldType": "single-select",
+        "type": "EQUALS",
+        "criteria": [
+          {
+            "key": "Y",
+            "name": "Ja"
+          },
+          {
+            "key": "N",
+            "name": "Nein"
+          }
+        ]
+      },
+      {
+        "key": "MEDS_ANTICOAGULANT",
+        "name": "Antikoagulanzien",
+        "fieldType": "single-select",
+        "type": "EQUALS",
+        "criteria": [
+          {
+            "key": "Y",
+            "name": "Ja"
+          },
+          {
+            "key": "N",
+            "name": "Nein"
+          }
+        ]
+      },
+      {
+        "key": "MEDS_CHEMO",
+        "name": "Chemotherapie",
+        "fieldType": "single-select",
+        "type": "EQUALS",
+        "criteria": [
+          {
+            "key": "Y",
+            "name": "Ja"
+          },
+          {
+            "key": "N",
+            "name": "Nein"
+          }
+        ]
+      },
+      {
+        "key": "MEDS_ANTIINFECTIVES",
+        "name": "Antiinfektiva",
+        "fieldType": "single-select",
+        "type": "EQUALS",
+        "criteria": [
+          {
+            "key": "Y",
+            "name": "Ja"
+          },
+          {
+            "key": "N",
+            "name": "Nein"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "BIOSAMPLE",
+    "name": "Bioprobe",
+    "fieldType": "group",
+    "childCategories": [
+      {
+        "key": "BIOSAMPLE_TYPE",
+        "name": "Probentyp",
+        "fieldType": "single-select",
+        "type": "EQUALS",
+        "criteria": [
+          {
+            "key": "LIQUID-EDTA",
+            "name": "EDTA-Liquid"
+          },
+          {
+            "key": "LIQUID-HEP",
+            "name": "Heparin-Liquid"
+          },
+          {
+            "key": "LIQUID-CIT",
+            "name": "Citrat-Liquid"
+          },
+          {
+            "key": "LIQUID-RNA-PAX",
+            "name": "Paxgene RNA Tube-Liquid"
+          },
+          {
+            "key": "LIQUID-RNA-TEM",
+            "name": "Tempus RNA Tube-Liquid"
+          },
+          {
+            "key": "LIQUID-SER",
+            "name": "Serum"
+          },
+          {
+            "key": "LIQUID-URI",
+            "name": "Urin"
+          },
+          {
+            "key": "LIQUID-STO-NAT",
+            "name": "Stuhl (nativ)"
+          },
+          {
+            "key": "LIQUID-STO-STA",
+            "name": "Stuhl (stabilisiert)"
+          },
+          {
+            "key": "LIQUID-SAL",
+            "name": "Speichel"
+          },
+          {
+            "key": "LIQUID-BAL",
+            "name": "Bronchoalveoläre Lavage"
+          },
+          {
+            "key": "LIQUID-BSW",
+            "name": "Bukkaler Abstrich"
+          },
+          {
+            "key": "LIQUID-PSW",
+            "name": "Peritonealer Abstrich"
+          },
+          {
+            "key": "LIQUID-PHL",
+            "name": "Rachenspülwasser"
+          },
+          {
+            "key": "LIQUID-FEC",
+            "name": "Fäkaler Abstrich"
+          },
+          {
+            "key": "TISSUE-FF",
+            "name": "Tissue - fresh frozen"
+          },
+          {
+            "key": "TISSUE-FFPE",
+            "name": "FFPE (Formalin-fixiert)"
+          },
+          {
+            "key": "TISSUE-PATH",
+            "name": "Tissue-Pathogen"
+          },
+          {
+            "key": "LIQUID-OTH",
+            "name": "Andere Flüssigprobe"
+          },
+          {
+            "key": "TISSUE-OTH",
+            "name": "Andere Gewebeprobe"
+          },
+          {
+            "key": "LIQUID-TBS",
+            "name": "Dicker Tropfen (thick blood smear)"
+          },
+          {
+            "key": "LIQUID-PLA",
+            "name": "EDTA-Plasma"
+          },
+          {
+            "key": "LIQUID-CIT-BLU",
+            "name": "Citrat-Blut"
+          },
+          {
+            "key": "LIQUID-CIT-PLA",
+            "name": "Citrat-Plasma"
+          },
+          {
+            "key": "LIQUID-BC",
+            "name": "Buffy coat"
+          },
+          {
+            "key": "LIQUID-RNA",
+            "name": "RNA"
+          },
+          {
+            "key": "LIQUID-DNA",
+            "name": "DNA"
+          },
+          {
+            "key": "LIQUID-PBMC",
+            "name": "PBMC"
+          },
+          {
+            "key": "LIQUID-URI-SED",
+            "name": "Urin-Sediment"
+          }
+        ]
+      }
+    ]
+  }
+]

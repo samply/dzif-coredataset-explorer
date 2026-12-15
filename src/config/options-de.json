@@ -1,0 +1,218 @@
+{
+  "siteMappings": {
+    "berlin-test": "Berlin",
+    "bonn": "Bonn",
+    "dresden": "Dresden",
+    "essen": "Essen",
+    "frankfurt": "Frankfurt",
+    "freiburg": "Freiburg",
+    "hannover": "Hannover",
+    "mainz": "Mainz",
+    "muenchen-lmu": "München(LMU)",
+    "muenchen-tum": "München(TUM)",
+    "ulm": "Ulm",
+    "wuerzburg": "Würzburg",
+    "mannheim": "Mannheim",
+    "dktk-test": "DKTK-Test",
+    "hamburg": "Hamburg",
+    "DKTK": "Denisburg"
+  },
+  "chartOptions": {
+    "patients": {
+      "legendMapping": {
+        "berlin": "Berlin",
+        "berlin-test": "Berlin",
+        "bonn": "Bonn",
+        "dresden": "Dresden",
+        "essen": "Essen",
+        "frankfurt": "Frankfurt",
+        "freiburg": "Freiburg",
+        "hannover": "Hannover",
+        "mainz": "Mainz",
+        "muenchen-lmu": "München(LMU)",
+        "muenchen-tum": "München(TUM)",
+        "ulm": "Ulm",
+        "wuerzburg": "Würzburg",
+        "mannheim": "Mannheim",
+        "dktk-test": "DKTK-Test",
+        "hamburg": "Hamburg",
+        "DKTK": "Denisburg"
+      }
+    },
+    "gender": {
+      "legendMapping": {
+        "male": "Männlich",
+        "female": "Weiblich",
+        "unknown": "Unbekannt",
+        "other": "Divers"
+      }
+    },
+    "sites": {
+      "legendMapping": {
+        "AFRP": "African Partner Site",
+        "BN": "Bonn",
+        "BOR": "Borstel",
+        "BS": "Braunschweig",
+        "BSDSMZ": "Braunschweig - DSMZ",
+        "DUE": "Düsseldorf",
+        "GI": "Gießen",
+        "H": "Hannover",
+        "HD": "Heidelberg",
+        "HH": "Hamburg Universität",
+        "HHBNI": "Hamburg (BNI)",
+        "HHUKE": "Hamburg (UKE)",
+        "HL": "Lübeck",
+        "K": "Köln",
+        "MLMU": "München (LMU)",
+        "MR": "Marburg",
+        "MTUM": "München (TUM)",
+        "RIEMS": "Riems",
+        "TUE": "Tübingen",
+        "OTHER": "Anderer Standort"
+      }
+    },
+    "diabetes": {
+      "legendMapping": {
+        "1": "Typ 1",
+        "2A": "Typ 2A - mit Insulin",
+        "2B": "Typ 2B - ohne Insulin",
+        "3": "Typ 3",
+        "4": "Typ 4/Gestationsdiabetes",
+        "N": "Nein",
+        "X": "Keine Information verfügbar"
+      }
+    },
+    "smoker": {
+      "legendMapping": {
+        "Y": "Ja",
+        "N": "Nein",
+        "FS": "Ehemalig",
+        "X": "Keine Information verfügbar"
+      }
+    },
+    "diagnosis": {},
+    "age": {},
+    "medicationStatements": {
+      "tooltips": {
+        "CH": "Chemotherapie",
+        "HO": "Hormontherapie",
+        "IM": "Immun-/Antikörpertherapie",
+        "KM": "Knochenmarktransplantation",
+        "ZS": "zielgerichtete Substanzen",
+        "CI": "Chemo- + Immun-/Antikörpertherapie",
+        "CZ": "Chemotherapie + zielgerichtete Substanzen",
+        "CIZ": "Chemo- + Immun-/Antikörpertherapie + zielgerichtete Substanzen",
+        "IZ": "Immun-/Antikörpertherapie + zielgerichtete Substanzen",
+        "SZ": "Stammzelltransplantation (inklusive Knochenmarktransplantation)",
+        "AS": "Active Surveillance",
+        "WS": "Wait and see",
+        "WW": "Watchful Waiting",
+        "SO": "Sonstiges"
+      }
+    },
+    "sample_kind": {
+      "hintText": [
+        "Verteilung der Probentypen die mit den identifizierten Patienten verbunden sind."
+      ],
+      "legendMapping": {
+        "LIQUID-EDTA": "EDTA",
+        "LIQUID-HEP": "Heparin",
+        "LIQUID-CIT": "Citrat",
+        "LIQUID-RNA-PAX": "Paxgene RNA Tube",
+        "LIQUID-RNA-TEM": "Tempus RNA Tube",
+        "LIQUID-SER": "Serum(- Gel)",
+        "LIQUID-URI": "Urin",
+        "LIQUID-STO-NAT": "Stuhl (nativ)",
+        "LIQUID-STO-STA": "Stuhl (stabilisiert)",
+        "LIQUID-SAL": "Speichel",
+        "LIQUID-BAL": "Bronchoalveoläre Lavage",
+        "LIQUID-BSW": "Bukkaler Abstrich (buccal swab)",
+        "LIQUID-PSW": "Peritonealer Abstrich (peritoneal swab)",
+        "LIQUID-PHL": "Rachenspülwasser (pharyngeal lavage)",
+        "LIQUID-FEC": "Fäkaler Abstrich (fecal swab)",
+        "TISSUE-FF": "fresh frozen",
+        "TISSUE-FFPE": "FFPE (Formalin-fixiert)",
+        "TISSUE-PATH": "Pathogen",
+        "LIQUID-OTH": "Andere Flüssigprobe",
+        "TISSUE-OTH": "Andere Gewebeprobe",
+        "X": "Probentyp unbekannt/Keine Information verfügbar",
+        "LIQUID-TBS": "Dicker Tropfen (thick blood smear)",
+        "LIQUID-PLA": "EDTA-Plasma",
+        "LIQUID-CIT-BLU": "Citrat-Blut",
+        "LIQUID-CIT-PLA": "Citrat-Plasma",
+        "LIQUID-BC": "Buffy Coat",
+        "LIQUID-RNA": "RNA",
+        "LIQUID-DNA": "DNA",
+        "LIQUID-PBMC": "PBMC",
+        "LIQUID-URI-SED": "Urin-Sediment"
+      }
+    },
+    "study": {
+      "hintText": [
+        "-TI-ACADEMY(TI DZIF Academy)",
+        "-TI-API(TI Afrikanische Partner Institutionen)",
+        "-TI-BB(TI Biobanking)",
+        "-TI-BP(TI Bioinformatics Platform)",
+        "-TI-BBD(TI Bioressourcen, Biodaten und digitale Gesundheit)",
+        "-TI-CTU(TI Clinical Trial Unit)",
+        "-TI-EPI(TI Epidemiology)",
+        "-TI-NA(TI Novel Antivirals)",
+        "-TI-PDU(TI Produktentwicklung)",
+        "-TI-PR(TI Pathogen Repository)",
+        "-TTU-CAIMI(TTU Ambulant erworbene Infektionen an mukosalen Grenzflächen)",
+        "-TTU-EI(TTU Neu auftretende Infektionskrankheiten)",
+        "-TTU-GII(TTU Gastrointestinal Infections)",
+        "-TTU-HAI(TTU Gesundheitssystem-assoziierte Infektionen)",
+        "-TTU-HA(TTU HAARBI)",
+        "-TTU-HEPATITIS(TTU Hepatitis)",
+        "-TTU-HIV(TTU HIV)",
+        "-TTU-IICH(TTU Infektionen im Immungeschwächten Wirt)",
+        "-TTU-MALARIA-NTD(TTU Malaria und vernachlässigte Tropenkrankheiten)",
+        "-TTU-NAB(TTU Neue Antibiotika)",
+        "-TTU-TB(TTU Tuberkulose)",
+        "-OTHER(Andere TTU/TI)"
+      ]
+    },
+    "studyKohorte": {
+      "hintText": [
+        "-TX(Transplantations-Kohorte)",
+        "-HIV(HIV-Kohorte)",
+        "-FWS(Fever Without Source)",
+        "-FWSC(Fever Without Source - Children)",
+        "-TIARA(TIARA: MDRO colonization in complex surgical patients)",
+        "-TBC(Tuberkulose)",
+        "-KS(Epstein-Barr-Virus)",
+        "-LACHMI(Controlled Human Malaria Infection)",
+        "-HBV(Hepatitis-Kohorte)",
+        "-COVT(COVID Autopsieregister)",
+        "-CRYO(DZIF Gewebebank)",
+        "-OTHER(Andere Kohorte/Studie)"
+      ]
+    }
+  },
+  "tableOptions": {
+    "headerData": [
+      {
+        "title": "Standorte",
+        "dataKey": "site"
+      },
+      {
+        "title": "Patienten",
+        "dataKey": "patients"
+      }
+    ]
+  },
+  "resultSummaryOptions": {
+    "title": "Ergebnisse",
+    "dataTypes": [
+      {
+        "title": "Patienten",
+        "dataKey": "patients"
+      },
+      {
+        "title": "Bioproben",
+        "dataKey": "samples"
+      }
+    ]
+  }
+}

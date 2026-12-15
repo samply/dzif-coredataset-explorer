@@ -1,0 +1,38 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 26
+          cache: npm
+      - run: npm ci
+      - run: npx prettier --check .
+      - run: npm run check
+      - run: npx eslint .
+      - run: npx vitest run
+
+  docker:
+    needs: check
+    permissions:
+      contents: read
+      packages: write
+      security-events: write
+      actions: read
+    uses: samply/github-workflows/.github/workflows/docker-ci.yml@main
+    with:
+      image-name: "samply/dzif-coredataset-explorer"
+      push-to: ghcr.io
+      ghcr-retention-policy: keep
+      build-platforms: "linux/amd64"
+    secrets:
+      DOCKERHUB_USERNAME: ${{ secrets.DOCKERHUB_USERNAME }}
+      DOCKERHUB_TOKEN: ${{ secrets.DOCKERHUB_TOKEN }}

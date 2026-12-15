@@ -1,0 +1,1281 @@
+{
+  "criteria": {
+    "gender": {
+      "Patient": "gender"
+    },
+    "CONSENT_SIGN": {
+      "Patient": "consentsigndate"
+    },
+    "CONSENT_RESTRICTION": {
+      "Patient": "CONSENT_RESTRICTION"
+    },
+    "CONSENT_SIGNDATE": {
+      "Patient": "consentsigndate"
+    },
+    "MH_KIDCHR": {
+      "Anamnese": "MH_KIDCHR"
+    },
+    "CONSENT_VERSDATE": {
+      "Patient": "consentversdate"
+    },
+    "PARTICIPANT_TYPE": {
+      "Patient": "PARTICIPANT_TYPE"
+    },
+    "STUDY_ENDPOINT": {
+      "Patient": "consentinclusionendpoint"
+    },
+    "DATE_OF_DEATH": {
+      "Patient": "deathdate"
+    },
+    "AFFILIATION_TTU_TI": {
+      "Study": "AFFILIATION_TTU_TI"
+    },
+    "AFFILATION_STUDY": {
+      "Study": "AFFILATION_STUDY"
+    },
+    "ORG_UNIT": {
+      "Study": "ORG_UNIT"
+    },
+    "CONSENT_GENERAL": {
+      "Study": "CONSENT_GENERAL"
+    },
+    "VISIT_START": {
+      "VISIT": "visit_type_start"
+    },
+    "VISIT_TYPE": {
+      "VISIT": "visit_type"
+    },
+    "TRANSPLANTATION_ORGAN": {
+      "TRANSPLANTATION_ORGAN": "TRANSPLANTATION_ORGAN"
+    },
+    "SMOKING_STATUS": {
+      "Anamnese": "smoker"
+    },
+    "CARDVASC_HT": {
+      "Anamnese": "cardvasht"
+    },
+    "CARDVASC_CHD": {
+      "Anamnese": "cardvaschd"
+    },
+    "CARDVASC": {
+      "Anamnese": "cardvasc"
+    },
+    "CHR_LUNG": {
+      "Anamnese": "chr_lung"
+    },
+    "CHR_LIVERDIS": {
+      "Anamnese": "chr_liverdis"
+    },
+    "CHR_MYOBAKT": {
+      "Anamnese": "chr_myobakt"
+    },
+    "RHEU_IMMU": {
+      "Anamnese": "rheu_immu"
+    },
+    "MALARIA": {
+      "Anamnese": "malaria"
+    },
+    "MH_DYSLIP": {
+      "Anamnese": "mh_dyslip"
+    },
+    "MH_PSY": {
+      "Anamnese": "mh_psy"
+    },
+    "CHR_VIRUS_HIV": {
+      "Anamnese": "chr_virus_hiv"
+    },
+    "CHR_VIRUS_HBV": {
+      "Anamnese": "chr_virus_hbv"
+    },
+    "CHR_VIRUS_HCV": {
+      "Anamnese": "chr_virus_hcv"
+    },
+    "CHR_VIRUS_OTHER": {
+      "Anamnese": "chr_virus_other"
+    },
+    "NEURO": {
+      "Anamnese": "neuro"
+    },
+    "DIABETES": {
+      "Anamnese": "diabetes"
+    },
+    "TUMOR_ACTIVE": {
+      "Anamnese": "tumor_active"
+    },
+    "TUMOR_MORPHOLOGY": {
+      "Anamnese": "TUMOR_MORPHOLOGY"
+    },
+    "CLINICAL_INFECTION": {
+      "CLIN_CONF_INF": "CLINICAL_INFECTION"
+    },
+    "MEDS": {
+      "MEDICATION": "MEDS"
+    },
+    "MEDS_IMMUNSUPPR": {
+      "MEDICATION": "MEDS_IMMUNSUPPR"
+    },
+    "MEDS_CORTISONE": {
+      "MEDICATION": "MEDS_CORTISONE"
+    },
+    "MEDS_ANTIHYPERTENSIVES": {
+      "MEDICATION": "MEDS_ANTIHYPERTENSIVES"
+    },
+    "MEDS_INSULIN": {
+      "MEDICATION": "MEDS_INSULIN"
+    },
+    "MEDS_ASTHMA": {
+      "MEDICATION": "MEDS_ASTHMA"
+    },
+    "MEDS_ANTIHISTAMINES": {
+      "MEDICATION": "MEDS_ANTIHISTAMINES"
+    },
+    "MEDS_ANTICOAGULANT": {
+      "MEDICATION": "MEDS_ANTICOAGULANT"
+    },
+    "MEDS_CHEMO": {
+      "MEDICATION": "MEDS_CHEMO"
+    },
+    "MEDS_ANTIINFECTIVES": {
+      "MEDICATION": "MEDS_ANTIINFECTIVES"
+    },
+    "BIOSAMPLE_TYPE": {
+      "BIOSAMPLE": "type"
+    },
+    "VAC_COVID": {
+      "VACCINATION": "VAC_COVID"
+    },
+    "VAC_INFLUENZA": {
+      "VACCINATION": "VAC_INFLUENZA"
+    },
+    "COMPLICATIONS": {
+      "COMPLICATION": "COMPLICATIONS"
+    },
+    "PTG_GENUS": {
+      "CLIN_CONF_INF": "PTG_GENUS"
+    },
+    "PTG_SPECIES": {
+      "CLIN_CONF_INF": "PTG_SPECIES"
+    },
+    "PTG_AB_METHOD": {
+      "Antibiogram": "PTG_AB_METHOD"
+    },
+    "PTG_AB_AGENT": {
+      "Antibiogram": "PTG_AB_AGENT"
+    },
+    "PTG_AB_RESULT": {
+      "Antibiogram": "PTG_AB_RESULT"
+    },
+    "TRANSPLANTATION": {
+      "TRANSPLANTATION": "TRANSPLANTATION"
+    },
+    "VITAL_BPS": {
+      "VITAL_SIGNS": "VITAL_BPS"
+    },
+    "VITAL_BPD": {
+      "VITAL_SIGNS": "VITAL_BPD"
+    },
+    "VITAL_HR": {
+      "VITAL_SIGNS": "VITAL_HR"
+    },
+    "VITAL_RR": {
+      "VITAL_SIGNS": "VITAL_RR"
+    },
+    "VITAL_POS": {
+      "VITAL_SIGNS": "VITAL_POS"
+    },
+    "VITAL_TEMP": {
+      "VITAL_SIGNS": "VITAL_TEMP"
+    },
+    "SYMPTOMS_Q": {
+      "SYMPTOMS": "SYMPTOMS_Q"
+    },
+    "SYMPTOMS_FEVER": {
+      "SYMPTOMS": "SYMPTOMS_FEVER"
+    },
+    "SYMPTOMS_CHILLS": {
+      "SYMPTOMS": "SYMPTOMS_CHILLS"
+    },
+    "SYMPTOMS_EXCESSPERSPIRATION": {
+      "SYMPTOMS": "SYMPTOMS_EXCESSPERSPIRATION"
+    },
+    "SYMPTOMS_THORACICPAIN": {
+      "SYMPTOMS": "SYMPTOMS_THORACICPAIN"
+    },
+    "SYMPTOMS_RESPDISTRESS": {
+      "SYMPTOMS": "SYMPTOMS_RESPDISTRESS"
+    },
+    "SYMPTOMS_BREATHINGPAIN": {
+      "SYMPTOMS": "SYMPTOMS_BREATHINGPAIN"
+    },
+    "SYMPTOMS_COUGH": {
+      "SYMPTOMS": "SYMPTOMS_COUGH"
+    },
+    "SYMPTOMS_RESPOTHER": {
+      "SYMPTOMS": "SYMPTOMS_RESPOTHER"
+    },
+    "SYMPTOMS_HEADACHE": {
+      "SYMPTOMS": "SYMPTOMS_HEADACHE"
+    },
+    "SYMPTOMS_FATIGUE": {
+      "SYMPTOMS": "SYMPTOMS_FATIGUE"
+    },
+    "SYMPTOMS_RHINITIS": {
+      "SYMPTOMS": "SYMPTOMS_RHINITIS"
+    },
+    "SYMPTOMS_DIARRHEA": {
+      "SYMPTOMS": "SYMPTOMS_DIARRHEA"
+    },
+    "SYMPTOMS_NAUSEA": {
+      "SYMPTOMS": "SYMPTOMS_NAUSEA"
+    },
+    "SYMPTOMS_STOMACHACHE": {
+      "SYMPTOMS": "SYMPTOMS_STOMACHACHE"
+    },
+    "SYMPTOMS_ANOSMIA": {
+      "SYMPTOMS": "SYMPTOMS_ANOSMIA"
+    },
+    "SYMPTOMS_MYALGIA": {
+      "SYMPTOMS": "SYMPTOMS_MYALGIA"
+    },
+    "SYMPTOMS_JAUNDICE": {
+      "SYMPTOMS": "SYMPTOMS_JAUNDICE"
+    },
+    "SYMPTOMS_RASH": {
+      "SYMPTOMS": "SYMPTOMS_RASH"
+    },
+    "SYMPTOMS_LYMPHADENOPATHY": {
+      "SYMPTOMS": "SYMPTOMS_LYMPHADENOPATHY"
+    }
+  },
+  "stratifiers": {
+    "Patient": {
+      "gender": "gender",
+      "inclusionage": "CAST(inclusionage as VARCHAR)"
+    },
+    "STUDY": {
+      "studykohorte": "AFFILATION_STUDY",
+      "study": "AFFILIATION_TTU_TI",
+      "orgout": "CONCAT(org_unit, '#', AFFILIATION_TTU_TI, '#', AFFILATION_STUDY)"
+    },
+    "anamnese": {
+      "smoker": "smoker",
+      "diabetes": "diabetes",
+      "cardvasht": "cardvasht",
+      "cardvaschd": "cardvaschd",
+      "cardvasc": "cardvasc",
+      "chr_lung": "chr_lung",
+      "mh_kidchr": "mh_kidchr",
+      "chr_liverdis": "chr_liverdis",
+      "rheu_immu": "rheu_immu",
+      "chr_myobakt": "chr_myobakt",
+      "malaria": "malaria",
+      "mh_dyslip": "mh_dyslip",
+      "mh_psy": "mh_psy",
+      "chr_virus_hiv": "chr_virus_hiv",
+      "chr_virus_hbv": "chr_virus_hbv",
+      "chr_virus_hcv": "chr_virus_hcv",
+      "chr_virus_other": "chr_virus_other",
+      "neuro": "neuro",
+      "tumor_active": "tumor_active"
+    },
+    "biosample": {
+      "type": "type"
+    },
+    "TRANSPLANTATION": {
+      "transplantout": "transplantation"
+    },
+    "TRANSPLANTATION_ORGAN": {
+      "transplantorgan": "TRANSPLANTATION_ORGAN"
+    },
+    "CLIN_CONF_INF": {
+      "infection": "CLINICAL_INFECTION"
+    }
+  },
+  "totals": {
+    "TRANSPLANTATION": {
+      "transplat": "ID"
+    },
+    "VISIT": {
+      "visits": "ID"
+    },
+    "biosample": {
+      "samples": "ID"
+    },
+    "Patient": {
+      "patients": "ID"
+    }
+  },
+  "tables": {
+    "Patient": {
+      "fields": {
+        "id": {
+          "type": "uuid",
+          "nullable": false,
+          "mapping": "$.entry[?(@.resource.resourceType=='Patient')].resource.id"
+        },
+        "study_id": {
+          "type": "uuid",
+          "nullable": false,
+          "reference": {
+            "foreign_key_table": "Study",
+            "foreign_key_column": "id"
+          },
+          "mapping": "$.entry[?(@.resource.resourceType=='Patient')].resource.extension[?(@.url=='https://fhir.dzif.ti-bbd.de/consent/STUDY_REF')].valueReference.reference"
+        },
+        "gender": {
+          "type": "string",
+          "nullable": true,
+          "max_length": 10,
+          "mapping": "$.entry[?(@.resource.resourceType=='Patient')].resource.extension[?(@.url=='https://fhir.dzif.ti-bbd.de/consent/SEX')].valueString"
+        },
+        "consent": {
+          "type": "string",
+          "nullable": true,
+          "max_length": 64,
+          "mapping": "$.entry[?(@.resource.resourceType=='Patient')].resource.extension[?(@.url=='https://fhir.dzif.ti-bbd.de/consent/CONSENT')].valueString"
+        },
+        "CONSENT_RESTRICTION": {
+          "type": "string",
+          "nullable": true,
+          "max_length": 64,
+          "mapping": "$.entry[?(@.resource.resourceType=='Patient')].resource.extension[?(@.url=='https://fhir.dzif.ti-bbd.de/consent/CONSENT_RESTRICTION')].valueString"
+        },
+        "consentsigndate": {
+          "type": "date",
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.resourceType=='Patient')].resource.extension[?(@.url=='https://fhir.dzif.ti-bbd.de/consent/CONSENT_SIGNDATE')].valueDate"
+        },
+        "consentwithdrawaldate": {
+          "type": "date",
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.resourceType=='Patient')].resource.extension[?(@.url=='https://fhir.dzif.ti-bbd.de/consent/WITHDRAWAL_DATE')].valueDate"
+        },
+        "consentwithdrawal": {
+          "type": "string",
+          "nullable": true,
+          "max_length": 64,
+          "mapping": "$.entry[?(@.resource.resourceType=='Patient')].resource.extension[?(@.url=='https://fhir.dzif.ti-bbd.de/consent/WITHDRAWAL')].valueString"
+        },
+        "PARTICIPANT_TYPE": {
+          "type": "string",
+          "nullable": false,
+          "max_length": 64,
+          "mapping": "$.entry[?(@.resource.resourceType=='Patient')].resource.extension[?(@.url=='https://fhir.dzif.ti-bbd.de/consent/PARTICIPANT_TYPE')].valueString"
+        },
+        "consentinclusionendpoint": {
+          "type": "string",
+          "nullable": true,
+          "max_length": 64,
+          "mapping": "$.entry[?(@.resource.resourceType=='Patient')].resource.extension[?(@.url=='https://fhir.dzif.ti-bbd.de/consent/STUDY_ENDPOINT')].valueString"
+        },
+        "consentversdate": {
+          "type": "date",
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.resourceType=='Patient')].resource.extension[?(@.url=='https://fhir.dzif.ti-bbd.de/consent/CONSENT_VERSDATE')].valueDate"
+        },
+        "deathdate": {
+          "type": "date",
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.resourceType=='Patient')].resource.extension[?(@.url=='https://fhir.dzif.ti-bbd.de/consent/DATE_OF_DEATH')].valueDate"
+        },
+        "inclusionage": {
+          "type": "integer",
+          "mapping": "$.entry[?(@.resource.resourceType=='Patient')].resource.extension[?(@.url=='https://fhir.dzif.ti-bbd.de/consent/AGE_AT_INCLUSION')].valueInteger"
+        }
+      },
+      "primary_key": {
+        "primary_key_field": "id"
+      }
+    },
+    "VISIT": {
+      "fields": {
+        "id": {
+          "type": "uuid",
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/VISITE')].resource.id"
+        },
+        "patient_id": {
+          "type": "uuid",
+          "nullable": false,
+          "reference": {
+            "foreign_key_table": "Patient",
+            "foreign_key_column": "id"
+          },
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/VISITE')].resource.subject.reference"
+        },
+        "visit_type": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/VISITE')].resource.extension[?(@.url=='https://fhir.dzif.ti-bbd.de/Observation/VISITE/VISIT_TYPE')].valueString"
+        },
+        "visit_type_number": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/VISITE')].resource.extension[?(@.url=='https://fhir.dzif.ti-bbd.de/Observation/VISITE/VISIT_TYPE_NUMBER')].valueString"
+        },
+        "visit_type_unit": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/VISITE')].resource.extension[?(@.url=='https://fhir.dzif.ti-bbd.de/Observation/VISITE/VISIT_TYPE_UNIT')].valueString"
+        },
+        "visit_type_start": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/VISITE')].resource.extension[?(@.url=='https://fhir.dzif.ti-bbd.de/Observation/VISITE/VISIT_START')].valueDate"
+        }
+      },
+      "primary_key": {
+        "primary_key_field": "id"
+      }
+    },
+    "Study": {
+      "fields": {
+        "id": {
+          "type": "uuid",
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/CONSENT')].resource.id"
+        },
+        "AFFILIATION_TTU_TI": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/CONSENT')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/CONSENT/AFFILIATION_TTU_TI')].code"
+        },
+        "AFFILATION_STUDY": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/CONSENT')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/CONSENT/AFFILATION_STUDY')].code"
+        },
+        "ORG_UNIT": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/CONSENT')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/CONSENT/ORG_UNIT')].code"
+        },
+        "CONSENT_GENERAL": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/CONSENT')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/CONSENT/CONSENT_GENERAL')].code"
+        }
+      },
+      "primary_key": {
+        "primary_key_field": "id"
+      },
+      "partition": "root"
+    },
+    "Anamnese": {
+      "fields": {
+        "id": {
+          "type": "uuid",
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Anamnese')].resource.id"
+        },
+        "visit_id": {
+          "type": "uuid",
+          "reference": {
+            "foreign_key_table": "VISIT",
+            "foreign_key_column": "id"
+          },
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Anamnese')].resource.extension[?(@.url=='https://fhir.dzif.ti-bbd.de/Observation/Anamnese/VISIT_REF')].valueReference.reference"
+        },
+        "rheu_immu": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Anamnese')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/Anamnese/RHEU_IMMU')].code"
+        },
+        "NEURO": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Anamnese')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/Anamnese/NEURO')].code"
+        },
+        "smoker": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Anamnese')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/Anamnese/smoker')].code"
+        },
+        "DIABETES": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Anamnese')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/Anamnese/DIABETES')].code"
+        },
+        "CHR_VIRUS_HIV": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Anamnese')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/Anamnese/CHR_VIRUS_HIV')].code"
+        },
+        "CHR_VIRUS_HBV": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Anamnese')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/Anamnese/CHR_VIRUS_HBV')].code"
+        },
+        "CHR_VIRUS_HCV": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Anamnese')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/Anamnese/CHR_VIRUS_HCV')].code"
+        },
+        "CHR_VIRUS_OTHER": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Anamnese')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/Anamnese/CHR_VIRUS_OTHER')].code"
+        },
+        "CARDVASC": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Anamnese')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/Anamnese/CARDVASC')].code"
+        },
+        "cardvasht": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Anamnese')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/Anamnese/CARDVASC-HT')].code"
+        },
+        "cardvaschd": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Anamnese')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/Anamnese/CARDVASC-CHD')].code"
+        },
+        "MH_KIDCHR": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Anamnese')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/Anamnese/MH_KIDCHR')].code"
+        },
+        "CHR_LIVERDIS": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Anamnese')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/Anamnese/CHR_LIVERDIS')].code"
+        },
+        "CHR_LUNG": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Anamnese')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/Anamnese/CHR_LUNG')].code"
+        },
+        "height": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Anamnese')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/Anamnese/height')].code"
+        },
+        "TUMOR_DIAG_YEAR": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Anamnese')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/Anamnese/TUMOR_DIAG_YEAR')].code"
+        },
+        "TUMOR_MORPHOLOGY": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Anamnese')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/Anamnese/TUMOR_MORPHOLOGY')].code"
+        },
+        "CHR_MYOBAKT": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Anamnese')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/Anamnese/CHR_MYOBAKT')].code"
+        },
+        "TUMOR_ACTIVE": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Anamnese')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/Anamnese/TUMOR_ACTIVE')].code"
+        },
+        "MALARIA": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Anamnese')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/Anamnese/MALARIA')].code"
+        },
+        "MH_DYSLIP": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Anamnese')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/Anamnese/MH_DYSLIP')].code"
+        },
+        "MH_PSY": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Anamnese')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/Anamnese/MH_PSY')].code"
+        }
+      },
+      "primary_key": {
+        "primary_key_field": "id"
+      }
+    },
+    "VACCINATION": {
+      "fields": {
+        "id": {
+          "type": "uuid",
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Vac')].resource.id"
+        },
+        "patient_id": {
+          "type": "uuid",
+          "reference": {
+            "foreign_key_table": "Patient",
+            "foreign_key_column": "id"
+          },
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Vac')].resource.subject.reference"
+        },
+        "VACCOVID19_ATCSYSTEM": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Vac')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/VAC/VACCOVID19_ATCSYSTEM')].code"
+        },
+        "VACCOVID19_DATE": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Vac')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/VAC/VACCOVID19_DATE')].code"
+        },
+        "VACINFLUENZA_ATCSYSTEM": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Vac')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/VAC/VACINFLUENZA_ATCSYSTEM')].code"
+        },
+        "VACINFLUENZA_DATE": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Vac')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/VAC/VACINFLUENZA_DATE')].code"
+        },
+        "VAC_COVID": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Vac')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/VAC/VAC_COVID')].code"
+        },
+        "VAC_INFLUENZA": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Vac')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/VAC/VAC_INFLUENZA')].code"
+        }
+      },
+      "primary_key": {
+        "primary_key_field": "id"
+      }
+    },
+    "TRANSPLANTATION": {
+      "fields": {
+        "id": {
+          "type": "uuid",
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/ORGAN_TRANSPLANT_GENERAL')].resource.id"
+        },
+        "patient_id": {
+          "type": "uuid",
+          "reference": {
+            "foreign_key_table": "Patient",
+            "foreign_key_column": "id"
+          },
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/ORGAN_TRANSPLANT_GENERAL')].resource.subject.reference"
+        },
+        "TRANSPLANTATION_EXDATE": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/ORGAN_TRANSPLANT_GENERAL')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/ORGAN_TRANSPLANT_GENERAL/TRANSPLANTATION_EXDATE')].code"
+        },
+        "TRANSPLANTATION": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/ORGAN_TRANSPLANT_GENERAL')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/ORGAN_TRANSPLANT_GENERAL/TRANSPLANTATION')].code"
+        },
+        "TRANSPLANTATION_AMOUNT_OF_TRANSPLANS": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/ORGAN_TRANSPLANT_GENERAL')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/ORGAN_TRANSPLANT_GENERAL/TRANSPLANTATION_AMOUNT_OF_TRANSPLANS')].code"
+        }
+      },
+      "primary_key": {
+        "primary_key_field": "id"
+      }
+    },
+    "TRANSPLANTATION_ORGAN": {
+      "fields": {
+        "id": {
+          "type": "uuid",
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/TRANSPLANTET_ORGAN')].resource.id"
+        },
+        "patient_id": {
+          "type": "uuid",
+          "reference": {
+            "foreign_key_table": "Patient",
+            "foreign_key_column": "id"
+          },
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/TRANSPLANTET_ORGAN')].resource.subject.reference"
+        },
+        "TRANSPLANTATION_ORGAN": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/TRANSPLANTET_ORGAN')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/TRANSPLANTET_ORGAN/TRANSPLANTATION_ORGAN')].code"
+        }
+      },
+      "primary_key": {
+        "primary_key_field": "id"
+      }
+    },
+    "VITAL_SIGNS": {
+      "fields": {
+        "id": {
+          "type": "uuid",
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Vital')].resource.id"
+        },
+        "patient_id": {
+          "type": "uuid",
+          "reference": {
+            "foreign_key_table": "Patient",
+            "foreign_key_column": "id"
+          },
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Vital')].resource.subject.reference"
+        },
+        "VITAL_BPD": {
+          "type": "real",
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Vital')].resource.extension[?(@.url=='https://fhir.dzif.ti-bbd.de/Observation/Vital/VITAL_BPD')].valueDecimal"
+        },
+        "VITAL_BPS": {
+          "type": "real",
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Vital')].resource.extension[?(@.url=='https://fhir.dzif.ti-bbd.de/Observation/Vital/VITAL_BPS')].valueDecimal"
+        },
+        "VITAL_HR": {
+          "type": "real",
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Vital')].resource.extension[?(@.url=='https://fhir.dzif.ti-bbd.de/Observation/Vital/VITAL_HR')].valueDecimal"
+        },
+        "VITAL_POS": {
+          "type": "real",
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Vital')].resource.extension[?(@.url=='https://fhir.dzif.ti-bbd.de/Observation/Vital/VITAL_POS')].valueDecimal"
+        },
+        "VITAL_RR": {
+          "type": "real",
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Vital')].resource.extension[?(@.url=='https://fhir.dzif.ti-bbd.de/Observation/Vital/VITAL_RR')].valueDecimal"
+        },
+        "VITAL_TEMP": {
+          "type": "real",
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Vital')].resource.extension[?(@.url=='https://fhir.dzif.ti-bbd.de/Observation/Vital/VITAL_TEMP')].valueDecimal"
+        }
+      },
+      "primary_key": {
+        "primary_key_field": "id"
+      }
+    },
+    "CLIN_CONF_INF": {
+      "fields": {
+        "id": {
+          "type": "uuid",
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Klinisch_gesicherte_Infektion')].resource.id"
+        },
+        "visit_id": {
+          "type": "uuid",
+          "reference": {
+            "foreign_key_table": "VISIT",
+            "foreign_key_column": "id"
+          },
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Klinisch_gesicherte_Infektion')].resource.extension[?(@.url=='https://fhir.dzif.ti-bbd.de/Observation/Klinisch_gesicherte_Infektion/VISIT_REF')].valueReference.reference"
+        },
+        "CLINICAL_INFECTION": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Klinisch_gesicherte_Infektion')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/Klinisch_gesicherte_Infektion/CLINICAL_INFECTION')].code"
+        },
+        "PTG_CULT_DATE": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Klinisch_gesicherte_Infektion')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/Klinisch_gesicherte_Infektion/PTG_CULT_DATE')].code"
+        },
+        "PTG_GENUS": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Klinisch_gesicherte_Infektion')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/Klinisch_gesicherte_Infektion/PTG_GENUS')].code"
+        },
+        "PTG_SPECIES": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Klinisch_gesicherte_Infektion')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/Klinisch_gesicherte_Infektion/PTG_SPECIES')].code"
+        },
+        "effectiveDateTime": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Klinisch_gesicherte_Infektion')].resource.effectiveDateTime"
+        }
+      },
+      "primary_key": {
+        "primary_key_field": "id"
+      }
+    },
+    "VIROLOGY_LAB": {
+      "fields": {
+        "id": {
+          "type": "uuid",
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/VIROLOGY_LABORATORY')].resource.id"
+        },
+        "anamnese_id": {
+          "type": "uuid",
+          "reference": {
+            "foreign_key_table": "Anamnese",
+            "foreign_key_column": "id"
+          },
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/VIROLOGY_LABORATORY')].resource.extension[?(@.url=='https://fhir.dzif.ti-bbd.de/Observation/VIROLOGY_LABORATORY/ANAMNESE_REF')].valueReference.reference"
+        }
+      },
+      "primary_key": {
+        "primary_key_field": "id"
+      }
+    },
+    "IMAGING": {
+      "fields": {
+        "id": {
+          "type": "uuid",
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/IMAGING')].resource.id"
+        },
+        "patient_id": {
+          "type": "uuid",
+          "reference": {
+            "foreign_key_table": "Patient",
+            "foreign_key_column": "id"
+          },
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/IMAGING')].resource.subject.reference"
+        }
+      },
+      "primary_key": {
+        "primary_key_field": "id"
+      }
+    },
+    "ENVIRONMENT": {
+      "fields": {
+        "id": {
+          "type": "uuid",
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/ENVIRONMENT')].resource.id"
+        },
+        "patient_id": {
+          "type": "uuid",
+          "reference": {
+            "foreign_key_table": "Patient",
+            "foreign_key_column": "id"
+          },
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/ENVIRONMENT')].resource.subject.reference"
+        }
+      },
+      "primary_key": {
+        "primary_key_field": "id"
+      }
+    },
+    "SYMPTOMS": {
+      "fields": {
+        "id": {
+          "type": "uuid",
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Symptome')].resource.id"
+        },
+        "patient_id": {
+          "type": "uuid",
+          "reference": {
+            "foreign_key_table": "Patient",
+            "foreign_key_column": "id"
+          },
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Symptome')].resource.subject.reference"
+        },
+        "SYMPTOMS_Q": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Symptome')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/Symptome/SYMPTOMS_Q')].code"
+        },
+        "SYMPTOMS_FEVER": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Symptome')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/Symptome/SYMPTOMS_FEVER')].code"
+        },
+        "SYMPTOMS_CHILLS": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Symptome')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/Symptome/SYMPTOMS_CHILLS')].code"
+        },
+        "SYMPTOMS_EXCESSPERSPIRATION": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Symptome')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/Symptome/SYMPTOMS_EXCESSPERSPIRATION')].code"
+        },
+        "SYMPTOMS_THORACICPAIN": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Symptome')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/Symptome/SYMPTOMS_THORACICPAIN')].code"
+        },
+        "SYMPTOMS_RESPDISTRESS": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Symptome')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/Symptome/SYMPTOMS_RESPDISTRESS')].code"
+        },
+        "SYMPTOMS_BREATHINGPAIN": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Symptome')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/Symptome/SYMPTOMS_BREATHINGPAIN')].code"
+        },
+        "SYMPTOMS_COUGH": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Symptome')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/Symptome/SYMPTOMS_COUGH')].code"
+        },
+        "SYMPTOMS_RESPOTHER": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Symptome')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/Symptome/SYMPTOMS_RESPOTHER')].code"
+        },
+        "SYMPTOMS_HEADACHE": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Symptome')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/Symptome/SYMPTOMS_HEADACHE')].code"
+        },
+        "SYMPTOMS_FATIGUE": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Symptome')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/Symptome/SYMPTOMS_FATIGUE')].code"
+        },
+        "SYMPTOMS_RHINITIS": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Symptome')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/Symptome/SYMPTOMS_RHINITIS')].code"
+        },
+        "SYMPTOMS_DIARRHEA": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Symptome')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/Symptome/SYMPTOMS_DIARRHEA')].code"
+        },
+        "SYMPTOMS_NAUSEA": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Symptome')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/Symptome/SYMPTOMS_NAUSEA')].code"
+        },
+        "SYMPTOMS_STOMACHACHE": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Symptome')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/Symptome/SYMPTOMS_STOMACHACHE')].code"
+        },
+        "SYMPTOMS_ANOSMIA": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Symptome')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/Symptome/SYMPTOMS_ANOSMIA')].code"
+        },
+        "SYMPTOMS_MYALGIA": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Symptome')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/Symptome/SYMPTOMS_MYALGIA')].code"
+        },
+        "SYMPTOMS_JAUNDICE": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Symptome')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/Symptome/SYMPTOMS_JAUNDICE')].code"
+        },
+        "SYMPTOMS_RASH": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Symptome')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/Symptome/SYMPTOMS_RASH')].code"
+        },
+        "SYMPTOMS_LYMPHADENOPATHY": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Symptome')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/Symptome/SYMPTOMS_LYMPHADENOPATHY')].code"
+        }
+      },
+      "primary_key": {
+        "primary_key_field": "id"
+      }
+    },
+    "COMPLICATION": {
+      "fields": {
+        "id": {
+          "type": "uuid",
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/COMPLICATIONS')].resource.id"
+        },
+        "visit_id": {
+          "type": "uuid",
+          "reference": {
+            "foreign_key_table": "VISIT",
+            "foreign_key_column": "id"
+          },
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/COMPLICATIONS')].resource.extension[?(@.url=='https://fhir.dzif.ti-bbd.de/Observation/COMPLICATIONS/VISIT_REF')].valueReference.reference"
+        },
+        "COMPLICATIONS": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/COMPLICATIONS')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/COMPLICATIONS/COMPLICATIONS')].code"
+        },
+        "COMPLICATIONS_DATE": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/COMPLICATIONS')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/COMPLICATIONS/COMPLICATIONS_DATE')].code"
+        }
+      },
+      "primary_key": {
+        "primary_key_field": "id"
+      }
+    },
+    "MEDICATION": {
+      "fields": {
+        "id": {
+          "type": "uuid",
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/MEDICATION')].resource.id"
+        },
+        "visit_id": {
+          "type": "uuid",
+          "reference": {
+            "foreign_key_table": "VISIT",
+            "foreign_key_column": "id"
+          },
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/MEDICATION')].resource.extension[?(@.url=='https://fhir.dzif.ti-bbd.de/Observation/MEDICATION/VISIT_REF')].valueReference.reference"
+        },
+        "ANTIBIOTICS_12M": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/MEDICATION')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/MEDICATION/ANTIBIOTICS_12M')].code"
+        },
+        "MEDS": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/MEDICATION')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/MEDICATION/MEDS')].code"
+        },
+        "MEDS_IMMUNSUPPR": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/MEDICATION')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/MEDICATION/MEDS_IMMUNSUPPR')].code"
+        },
+        "MEDS_CORTISONE": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/MEDICATION')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/MEDICATION/MEDS_CORTISONE')].code"
+        },
+        "MEDS_ANTIHYPERTENSIVES": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/MEDICATION')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/MEDICATION/MEDS_ANTIHYPERTENSIVES')].code"
+        },
+        "MEDS_INSULIN": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/MEDICATION')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/MEDICATION/MEDS_INSULIN')].code"
+        },
+        "MEDS_ASTHMA": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/MEDICATION')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/MEDICATION/MEDS_ASTHMA')].code"
+        },
+        "MEDS_ANTIHISTAMINES": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/MEDICATION')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/MEDICATION/MEDS_ANTIHISTAMINES')].code"
+        },
+        "MEDS_ANTICOAGULANT": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/MEDICATION')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/MEDICATION/MEDS_ANTICOAGULANT')].code"
+        },
+        "MEDS_CHEMO": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/MEDICATION')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/MEDICATION/MEDS_CHEMO')].code"
+        },
+        "MEDS_ANTIINFECTIVES": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/MEDICATION')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/MEDICATION/MEDS_ANTIINFECTIVES')].code"
+        }
+      },
+      "primary_key": {
+        "primary_key_field": "id"
+      }
+    },
+    "Antibiogram": {
+      "fields": {
+        "id": {
+          "type": "uuid",
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Antibiogram')].resource.id"
+        },
+        "clin_conf_inf_id": {
+          "type": "uuid",
+          "reference": {
+            "foreign_key_table": "CLIN_CONF_INF",
+            "foreign_key_column": "id"
+          },
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Antibiogram')].resource.extension[?(@.url=='https://fhir.dzif.ti-bbd.de/Observation/Antibiogram/CLINIC_REF')].valueReference.reference"
+        },
+        "PTG_AB_METHOD": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Antibiogram')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/Antibiogram/PTG_AB_METHOD')].code"
+        },
+        "PTG_AB_AGENT": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Antibiogram')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/Antibiogram/PTG_AB_AGENT')].code"
+        },
+        "PTG_AB_RESULT": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Antibiogram')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/Antibiogram/PTG_AB_RESULT')].code"
+        },
+        "PTG_AB_MIC": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/Antibiogram')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/Antibiogram/PTG_AB_MIC')].code"
+        }
+      },
+      "primary_key": {
+        "primary_key_field": "id"
+      }
+    },
+    "BIOSAMPLE": {
+      "fields": {
+        "id": {
+          "type": "uuid",
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Specimen/BIOSAMPLE')].resource.id"
+        },
+        "type": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Specimen/BIOSAMPLE')].resource.type.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/BIOSAMPLE/TYPE')].code"
+        },
+        "patient_id": {
+          "type": "uuid",
+          "nullable": false,
+          "reference": {
+            "foreign_key_table": "Patient",
+            "foreign_key_column": "id"
+          },
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Specimen/BIOSAMPLE')].resource.subject.reference"
+        }
+      },
+      "primary_key": {
+        "primary_key_field": "id"
+      }
+    },
+    "BIOSAMPLECOLLECTION": {
+      "fields": {
+        "id": {
+          "type": "uuid",
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/BIOSAMPLECOLLECTION')].resource.id"
+        },
+        "patient_id": {
+          "type": "uuid",
+          "reference": {
+            "foreign_key_table": "Patient",
+            "foreign_key_column": "id"
+          },
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/BIOSAMPLECOLLECTION')].resource.subject.reference"
+        },
+        "PTG_AB_MIC": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/BIOSAMPLECOLLECTION')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/BIOSAMPLECOLLECTION/RETRIEVAL_DATE')].code"
+        },
+        "RETRIEVAL_TIME": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/BIOSAMPLECOLLECTION')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/BIOSAMPLECOLLECTION/RETRIEVAL_TIME')].code"
+        },
+        "SITE": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/BIOSAMPLECOLLECTION')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/BIOSAMPLECOLLECTION/SITE')].code"
+        },
+        "RETRIEVAL": {
+          "type": "string",
+          "max_length": 64,
+          "nullable": true,
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/BIOSAMPLECOLLECTION')].resource.code.coding[?(@.system=='https://fhir.dzif.ti-bbd.de/Observation/BIOSAMPLECOLLECTION/RETRIEVAL')].code"
+        }
+      },
+      "primary_key": {
+        "primary_key_field": "id"
+      }
+    },
+    "CLINICAL_LAB": {
+      "fields": {
+        "id": {
+          "type": "uuid",
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/CLINICAL_LABORATORY')].resource.id"
+        },
+        "patient_id": {
+          "type": "uuid",
+          "reference": {
+            "foreign_key_table": "Patient",
+            "foreign_key_column": "id"
+          },
+          "mapping": "$.entry[?(@.resource.meta.profile[0]=='https://fhir.dzif.ti-bbd.de/Observation/CLINICAL_LABORATORY')].resource.subject.reference"
+        }
+      },
+      "primary_key": {
+        "primary_key_field": "id"
+      }
+    }
+  },
+  "setup": []
+}
