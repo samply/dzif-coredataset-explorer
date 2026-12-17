@@ -4,10 +4,9 @@ import { defineConfig } from 'vitest/config';
 
 export default defineConfig({
 	server: {
-    	allowedHosts: ['bridgehead.dev.dzif.de']
+		allowedHosts: true
 	},
 	plugins: [
-		// SvelteKit 3 no longer reads svelte.config.js - config goes here.
 		sveltekit({
 			preprocess: sveltePreprocess()
 		})
